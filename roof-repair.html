@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中式屋顶修补件 · 檐口与脊瓦 · TianTong</title><link rel="stylesheet" href="style.css">
+</head><body><main>
+<nav><a href="index.html">全部指南 / All guides</a> · <a lang="en" href="#en">English</a></nav>
+<header><h1>中式屋顶修补件 · 檐口与脊瓦</h1><p lang="en">Chinese Roof Repair Kit | Clay Eaves, Corners and Ridge Caps</p></header>
+<p>这 11 件静态组件用来补齐现有屋顶的檐口、山墙边和屋脊。套件包括直檐、阴角、阳角、左右封檐、脊瓦段、脊端收头，以及可独立放置的莲花筒瓦、滴水瓦、板瓦和外露椽尾。</p>
+<h2>先拼出 2.40 米长的直檐</h2>
+<ol><li>解压 <code>ChineseRoofRepair_1.0.zip</code>，从 <code>Modules/</code> 导入 <code>Eave_Straight_120.glb</code>。各独立文件保留拼装原点；总览 GLB 则把十一件散开陈列。从总览取件时先重置其位置。也可以在 Blender 4.5 中打开 <code>ChineseRoofRepair.blend</code> 编辑源模型。</li>
+<li>在 Blender 局部坐标中，Z 向上、+X 沿屋檐、+Y 朝屋脊。将首段放在檐线上，沿 +X 复制并平移 1.20 米，两段正好铺满 2.40 米。从檐下检查椽尾、木底板和滴水瓦是否朝外。</li>
+<li>要转 90°，把 <code>Eave_Outer_90</code> 或 <code>Eave_Inner_90</code> 的入口对齐前段末端。以角件自身原点为基准，外角出口为 (0.611155, 0.611155, 0) 米，内角出口为 (0.611155, −0.611155, 0) 米。在出口放下一段直檐，分别绕 Z 旋转 +90° 或 −90°。角件按套件自带坡度和深度制作。</li></ol>
+<h2>封住山墙和屋脊端口</h2>
+<p>两侧山墙边分别使用 <code>Verge_Left</code> 和 <code>Verge_Right</code>，让局部 +Y 沿坡向上。将 <code>Ridge_Run_120</code> 提到实际屋脊高度，沿 +X 每 1.20 米重复。用 <code>Ridge_Closed_Terminal</code> 收住正 X 端；在起点使用同一端件时，水平旋转 180°。</p>
+<p>随包提供表面 UV 以及颜色、法线和粗糙度贴图。完整建筑主体由场景提供，交付件为单一细节级别；角色碰撞与额外 LOD 可按目标项目制作。</p>
+<section lang="en" id="en"><h2>Quick-start guide</h2>
+<p>Use the 11 static components on an existing roof. The kit includes a straight eave, inside and outside corners, left and right verges, a ridge run and terminal, plus a separate lotus cover tile, drip pan, field pan and exposed rafter tail.</p>
+<h3>Assemble a 2.40 m eave</h3>
+<ol><li>Extract <code>ChineseRoofRepair_1.0.zip</code> and import <code>Modules/Eave_Straight_120.glb</code>. Each individual module keeps its assembly pivot. The overview GLB displays all 11 parts spaced apart, so reset a part’s location before assembly. Open <code>ChineseRoofRepair.blend</code> in Blender 4.5 for editable source geometry.</li>
+<li>In Blender local coordinates, Z is up, +X follows the eave and +Y points uphill. Place the first span on the eave line. Duplicate it 1.20 m along +X for a 2.40 m run. Inspect the rafter tails, soffit and drip edges from below.</li>
+<li>Place <code>Eave_Outer_90</code> or <code>Eave_Inner_90</code> at the end of the straight. Relative to the corner’s own origin, the outer exit is (0.611155, 0.611155, 0) m and the inner exit is (0.611155, −0.611155, 0) m. Place the next straight at that exit and rotate it +90° or −90° about Z respectively. The corners match the kit’s eave depth and pitch.</li></ol>
+<h3>Finish the verge and ridge</h3><p>Fit <code>Verge_Left</code> and <code>Verge_Right</code> with +Y facing uphill. Set <code>Ridge_Run_120</code> at the roof’s ridge height and repeat it every 1.20 m. Fit <code>Ridge_Closed_Terminal</code> at the positive-X end. Rotate a copy 180° for the beginning of the run.</p>
+<p>The meshes have surface UVs and baked base colour, normal and roughness maps. Supply the building, gameplay collision and any additional LODs required for the scene.</p>
+</section></main></body></html>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>自然史馆 · 六件展陈设施 · TianTong</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body><main>
+<nav><a href="index.html">全部指南 / All guides</a> · <a href="#en" lang="en">English</a></nav>
+<header><h1>自然史馆 · 六件展陈设施</h1><p lang="en">Natural History Museum | Exhibition Display Fittings</p></header>
+<p>版本 1.0 提供六件可独立摆放的设施，其中两件用于承托展品。院落铺地也随包提供。标本、植物、动物和水面由你自己的场景提供，商品图里的摄影机和棚灯仅用于拍摄。</p>
+<h2>按用途选择模型</h2>
+<ul>
+  <li><strong>展桌和小底座</strong>　<code>SpecimenTable.glb</code> 是圆形展桌，桌沿最宽处直径约 1.29 米，桌高 0.75 米。<code>StudyMount.glb</code> 是独立的圆形小底座，底脚直径约 39 厘米，高约 13 厘米，可托起自己的标本。</li>
+  <li><strong>陶盆和石池</strong>　<code>PlantBowl.glb</code> 是带土的陶盆，直径约 86 厘米。<code>PondStonework.glb</code> 是一座约 6.93 × 2.94 米的空石池。</li>
+  <li><strong>展签和铺地</strong>　<code>SpecimenPlaque.glb</code> 是一块宽 64 厘米的搪瓷展签。<code>CourtPaving.glb</code> 是约 27.4 × 32.1 米的院落铺地，适合摆放多组展桌。</li>
+</ul>
+<h2>搭出第一个展位</h2>
+<ol>
+  <li>想直接修改样例布局，用 Blender 4.5 打开 Blender 压缩包里的 <code>CollectionFittings.blend</code>。想单独使用某件设施，从 GLB 压缩包选择相应文件，用 <strong>文件 → 导入 → glTF 2.0</strong> 导入。模型按米制作，GLB 内嵌贴图。</li>
+  <li>将展桌摆到铺地上，再把陶盆或小底座放到桌面中央。展签面向观众一侧。如果要摆多种标本，可复制展签，并为每个副本建立独立的搪瓷材质。</li>
+  <li>在矢量编辑器打开任一压缩包中的 <code>EditYourLabel.svg</code>，分别编辑中文和英文文字，选用本机含所需字形的字体。导出 <strong>1536 × 552 像素</strong>的 PNG，在展签的 <code>Collection | Enamel</code> 材质中替换 Base Color 图像。切到材质预览，确认文字和编号清楚。</li>
+</ol>
+<section lang="en" id="en">
+<h2>Quick-start guide</h2>
+<p>Version 1.0 includes six independently placeable fittings. Two support specimens, and the courtyard paving is included. Bring your own specimens, plants, wildlife and water surface. The gallery camera and studio lighting are used for photography.</p>
+<h3>Choose a fitting</h3>
+<ul>
+  <li><strong>Supports.</strong> <code>SpecimenTable.glb</code> is a round display table measuring about 1.29 m in diameter at its widest rim and 0.75 m high. <code>StudyMount.glb</code> is a separate round plinth with a foot about 39 cm in diameter and a height of about 13 cm.</li>
+  <li><strong>Vessels.</strong> <code>PlantBowl.glb</code> is a soil-filled ceramic bowl about 86 cm across. <code>PondStonework.glb</code> is an empty stone basin about 6.93 × 2.94 m.</li>
+  <li><strong>Signage and floor.</strong> <code>SpecimenPlaque.glb</code> is a 64 cm wide enamel label. <code>CourtPaving.glb</code> supplies a paved area of about 27.4 × 32.1 m.</li>
+</ul>
+<h3>Arrange and label a specimen</h3>
+<ol>
+  <li>Open <code>CollectionFittings.blend</code> from the Blender archive in Blender 4.5 for the prepared arrangement. To use one fitting, extract it from the GLB archive and choose <strong>File → Import → glTF 2.0</strong>. Each GLB uses metres and has embedded textures.</li>
+  <li>Place the table on the paving, centre the ceramic bowl or plinth on top, and turn the label towards visitors. For several different labels, give each duplicate its own copy of the enamel material.</li>
+  <li>Open <code>EditYourLabel.svg</code> from either archive in a vector editor. Edit the English and Chinese lines separately using a local font with the characters you need. Export a <strong>1536 × 552 px</strong> PNG. Replace the Base Color image in the plaque’s <code>Collection | Enamel</code> material and inspect the lettering in Material Preview.</li>
+</ol>
+</section>
+</main></body></html>
