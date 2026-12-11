@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>中式庭园植物 · 六种标本 · TianTong</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body><main>
+  <nav><a href="index.html">全部指南 / All guides</a> · <a href="#en" lang="en">English</a></nav>
+  <header><h1>中式庭园植物 · 六种标本</h1><p lang="en">Chinese Garden Botanicals | Six Plant Specimens</p></header>
+  <p>可以单独取一枝梅花摆在窗下，或将带花苞、盛花和莲蓬的荷花放在水边。包内有六个独立的静态 GLB，每个都带材质。商品图中的花盆、地面和灯光为拍摄布景。</p>
+  <h2>按文件选植物</h2>
+  <ul>
+    <li><code>MeiBlossom.glb</code>　开花梅枝，高约 74 厘米。适合花器或枝头特写。</li>
+    <li><code>SpringOrchid.glb</code>　春兰，高约 27 厘米，是六件中最矮的一株。</li>
+    <li><code>BambooSheaths.glb</code>　竹笋与脱落的笋箨，高约 62 厘米。落箨可从内外两面近看。</li>
+    <li><code>Chrysanthemum.glb</code>　黄色庭菊，高约 58 厘米。</li>
+    <li><code>Lotus.glb</code>　荷花，高约 88 厘米，同一件模型上可见花苞、盛花、莲蓬和卷叶。</li>
+    <li><code>RoseGlorybower.glb</code>　臭牡丹（<i>Clerodendrum bungei</i>），高约 67 厘米，花冠有细长花筒，并带深色果实。</li>
+  </ul>
+  <h2>第一次放置</h2>
+  <ol>
+    <li>解压 <code>GardenBotanicals_GLB.zip</code>，在 <code>GardenBotanicals/Models/</code> 中选一件。在 Blender 选择 <strong>File → Import → glTF 2.0</strong>，打开相应 GLB。</li>
+    <li>模型按米制作，原点在各自的实物底部。先用默认缩放把春兰放在花盆土面，核对高度约 27 厘米，再按场景需求调整。</li>
+    <li>切到材质预览，从斜下方检查荷叶背面的纹理。叶片正反面各有几何和贴图区域。若手工重建材质，颜色图用 sRGB，法线图为 OpenGL 切线空间，打包纹理的绿色通道是粗糙度。</li>
+  </ol>
+  <p>每件只有一级网格，约 2.54 万至 16.16 万三角面。适合逐株陈列或近景取材；需要大面积铺植时，可先用预期株数在目标设备上测试。</p>
+  <section id="en" lang="en">
+    <h2>Choose a specimen</h2>
+    <p>The six static GLBs each contain one plant with embedded materials. The gallery pots, ground and lighting are staging.</p>
+    <ul>
+      <li><code>MeiBlossom.glb</code> — a flowering mume branch, about 74 cm tall.</li>
+      <li><code>SpringOrchid.glb</code> — a spring orchid, about 27 cm tall.</li>
+      <li><code>BambooSheaths.glb</code> — bamboo shoots with shed sheaths, about 62 cm tall. The inside and outside of the dry sheaths are visible.</li>
+      <li><code>Chrysanthemum.glb</code> — a yellow garden chrysanthemum, about 58 cm tall.</li>
+      <li><code>Lotus.glb</code> — a sacred lotus, about 88 cm tall, with a bud, open flower, seed head and rolled foliage.</li>
+      <li><code>RoseGlorybower.glb</code> — rose glorybower, about 67 cm tall, with long-tubed flowers and dark fruit.</li>
+    </ul>
+    <h2>Place the first plant</h2>
+    <ol>
+      <li>Extract <code>GardenBotanicals_GLB.zip</code>. In Blender choose <strong>File → Import → glTF 2.0</strong> and select a GLB in <code>GardenBotanicals/Models/</code>.</li>
+      <li>Keep the default scale. Each model uses metres and has its origin at its physical base. Set the orchid on the soil in a planter and check that it measures about 27 cm tall.</li>
+      <li>In Material Preview, look at a lotus leaf from below to see the reverse surface. The two faces have distinct geometry and texture regions. When manually assigning textures, use sRGB for base colour, OpenGL tangent-space normals and the green channel of the packed image for roughness.</li>
+    </ol>
+    <p>Each model has one detail level and approximately 25,400–161,600 triangles. For large plantings, test a representative number of instances on the target device.</p>
+  </section>
+  <p><a href="https://www.fab.com/listings/424586ce-c340-41dd-86e1-b67f603b60e5">查看 Fab 商品 / View on Fab</a></p>
+</main></body>
+</html>

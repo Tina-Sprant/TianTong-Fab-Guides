@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>庭园老梅 · TianTong</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body><main>
+  <nav><a href="index.html">全部指南 / All guides</a> · <a href="#en" lang="en">English</a></nav>
+  <header><h1>庭园老梅</h1><p lang="en">Old Flowering Plum | Garden Tree</p></header>
+  <p>一株老梅（<i>Prunus mume</i>），高约 2.14 米、宽约 2.74 米、进深约 1.17 米。七条板根汇入矮壮的主干，树干上有中空的心材和两处形成愈合组织的旧枝端。拱形枝条上同时带有花苞、半开的花和五瓣粉花，还有少量初展的叶片。</p>
+  <h2>导入并找到适合的角度</h2>
+  <ol>
+    <li>解压 <code>OldGardenPlum_GLB.zip</code>，在 Blender 选择 <strong>File → Import → glTF 2.0</strong>，打开 <code>OldGardenPlum/Models/OldGardenPlum.glb</code>。树皮、花和叶片分别使用独立材质槽，贴图内嵌在同一文件中。</li>
+    <li>按默认缩放导入，把树基原点放在地面。沿竖轴转动整株，找到能看见树洞和板根的角度，再调整周围墙面或石景的距离。树冠横向展开比前后进深宽，摆在窄院时可先试着让长枝顺着墙面生长。</li>
+    <li>切到材质预览，先看分叉处的树皮，再从下方检查嫩叶背面。若手动连接贴图，颜色图使用 sRGB；法线为 OpenGL 切线空间。粗糙度位于打包图的绿色通道。</li>
+  </ol>
+  <p>买家包包含一件静态树模型，共 153,924 个三角面、一级细节和三种材质槽。展示图中的花盆、地面和灯光属于布景。需要风动或远景替代网格时，可在自己的项目中另行制作。</p>
+  <section id="en" lang="en">
+    <h2>Place the flowering tree</h2>
+    <p>This mature mume has a low, hollow trunk, seven buttress roots and two callused branch ends. Pink buds, half-open flowers, five-petalled blossoms and a few emerging leaves grow along its arching limbs. It measures approximately 2.74 m wide, 1.17 m deep and 2.14 m high.</p>
+    <ol>
+      <li>Extract <code>OldGardenPlum_GLB.zip</code>. In Blender choose <strong>File → Import → glTF 2.0</strong> and open <code>OldGardenPlum/Models/OldGardenPlum.glb</code>. The single GLB contains the tree, embedded textures and separate material slots for bark, flowers and leaves.</li>
+      <li>Keep the default scale and place the base origin at ground level. Rotate around the vertical axis until the hollow and buttress roots face your camera. In a narrow courtyard, try running the longer branches parallel to the wall.</li>
+      <li>Inspect the bark around a fork in Material Preview, then look up at an emerging leaf from below. When assigning textures manually, use sRGB for base colour, OpenGL tangent-space normals and the green channel of the packed image for roughness.</li>
+    </ol>
+    <p>The download contains one static tree with 153,924 triangles, one detail level and three material slots. The gallery planter, ground and lighting are presentation scenery. Wind motion and additional distance meshes can be authored in your project.</p>
+  </section>
+  <p><a href="https://www.fab.com/listings/69aaf13f-dc84-4508-8fa0-5c85150fad54">查看 Fab 商品 / View on Fab</a></p>
+</main></body>
+</html>

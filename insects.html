@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>池畔蜻蜓与豆娘 · TianTong</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body><main>
+<nav><a href="index.html">全部指南 / All guides</a> · <a href="#english" lang="en">English</a></nav>
+<header><h1>池畔蜻蜓与豆娘</h1><p lang="en">Dragonfly and Damselfly | Pond Insects</p></header>
+<p>两个静态 GLB 可以独立摆放。红蜻蜓四翼平展，身体长约 5.34 厘米，展翅宽约 8.72 厘米；蓝豆娘收拢双翼，身体长约 4.07 厘米，整体宽约 0.97 厘米。</p>
+<h2>在叶片或枝梢上摆放</h2><ol><li>在 Blender 中选择 <strong>File → Import → glTF 2.0</strong>，打开 <code>Models/Scarlet_Dragonfly.glb</code> 或 <code>Models/Blue_Damselfly.glb</code>。GLB 已内嵌材质和纹理。若很难找到模型，选中后用 <strong>Frame Selected</strong> 聚焦。</li>
+<li>模型原点在底部中央。先把原点对到叶面或枝梢，从侧面看六足与表面的接触，再微调高度。展翅的红蜻蜓需要给两侧翼尖留出空间。</li></ol>
+<h2>检查半透明翅膜</h2><p>若翅面看起来像一整块不透明塑料，请单独检查 <code>DragonflyWings</code> 或 <code>DamselflyWings</code>。翅膜使用双面渲染和 Alpha 混合，透明度取自基础色贴图的 Alpha；身体材质保持不透明。每个文件有一个精度级别，采用固定停栖姿势。飞行动画、碰撞和栖枝需由场景另外提供。</p>
+<section id="english" lang="en"><h2>Quick-start guide</h2>
+<p>The scarlet dragonfly is 5.34 cm long and spans 8.72 cm across its open wings. The blue damselfly is 4.07 cm long, with its folded wings giving it a width of about 0.97 cm. Each static insect has its own GLB.</p>
+<ol><li>In Blender, use <strong>File → Import → glTF 2.0</strong> and select <code>Models/Scarlet_Dragonfly.glb</code> or <code>Models/Blue_Damselfly.glb</code>. Textures are embedded. Use <strong>Frame Selected</strong> to find the life-size mesh after import.</li>
+<li>Place the bottom-centred origin on your leaf or twig. Check the feet from the side and adjust the height to match the perch. Leave clearance for the open wingtips.</li>
+<li>If the wing film looks solid, inspect the wing material separately. <code>DragonflyWings</code> and <code>DamselflyWings</code> both use two-sided alpha blending with opacity in the base colour alpha. The body uses an opaque material.</li></ol>
+<p>Both insects have one authored detail level and a fixed resting pose. Supply perches, collision or flight animation in your own scene as needed.</p>
+</section>
+<p><a href="https://www.fab.com/listings/325a0f49-c363-4ebf-a4b9-6dc0bcf4d3b7">查看 Fab 商品 / View on Fab</a></p>
+</main></body>
+</html>

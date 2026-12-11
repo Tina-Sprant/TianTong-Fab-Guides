@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>乡村柴灶与竹匾晒场 · TianTong</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<nav><a href="index.html">全部指南 / All guides</a> · <a href="#en" lang="en">English</a></nav>
+<header><h1>乡村柴灶与竹匾晒场</h1><p lang="en">Rural Hearth and Drying Yard | Chinese Courtyard</p></header>
+<p>院子的一侧是带拱形灶膛、嵌入式铁锅和烟囱的柴灶，旁边有陶罐、石臼和劈柴。另一侧的竹架晾着辣椒和蘑菇，矮凳上的第三只竹匾空着，可以看清底部编织。石板地面、灶台和这些器具共同构成一个静态场景道具。</p>
+<h2>第一次放置</h2>
+<ol><li>解压 <code>MountainHearthYard_1.0.zip</code>，在 Blender 中选 <strong>文件 → 导入 → glTF 2.0</strong>，载入 <code>MountainHearthYard.glb</code>。尺寸约为 5.15 × 3.11 米，高 2.78 米。原点位于底部中心。</li>
+<li>将原点放到院落地面，检查模型自带的石板边缘与场景地面是否衔接。整组随同一个网格移动；若场景要单独拿起一只竹匾，可在建模软件里先把对应几何分离成独立物体。</li>
+<li>切到材质预览，从灶口看灰泥和铁锅，再从空竹匾上方向下检查编织细节。模型自带 12 个 PBR 材质和 36 张内嵌图像。</li></ol>
+<h2>碰撞与互动</h2>
+<p>压缩包中的 <code>CollisionBoxes.json</code> 记录 8 个定向碰撞盒的中心、完整尺寸及旋转，供游戏引擎创建碰撞体。取物和烹饪交互需要在项目中制作。随包的一套 UV 用于表面纹理；需要烘焙光照时需另建光照 UV。</p>
+<section lang="en" id="en"><h2>Quick-start guide</h2>
+<p>A recessed wok sits above the arched firebox. A capped chimney, jar, mortar and split firewood complete the hearth side. Two bamboo trays hold chilies and mushrooms. A third tray sits empty on a stool, exposing the weave. The cookware, yard paving, drying rack and produce share one static scene mesh.</p>
+<h2>Place the courtyard</h2>
+<ol><li>Extract <code>MountainHearthYard_1.0.zip</code> and import <code>MountainHearthYard.glb</code> with <strong>File → Import → glTF 2.0</strong> in Blender. It measures approximately 5.15 × 3.11 m and stands 2.78 m high.</li>
+<li>Place the base-centred origin at ground level. Check the edge of the supplied flagstones against the surrounding terrain. The entire yard moves as a single mesh. To use a tray as a pickup, first separate its geometry into an independent object in your modelling tool.</li>
+<li>Switch to material preview. Look into the hearth to inspect the plaster and iron, then down at the empty tray to inspect the weave. The GLB contains 12 PBR materials and 36 embedded images.</li></ol>
+<p>The companion <code>CollisionBoxes.json</code> describes eight oriented boxes. Use their local centres, full sizes and rotations to create colliders for your engine. Implement pickup or cooking interactions in your project. The supplied UV set maps the surfaces. Generate separate lightmap UVs if you use baked lighting.</p>
+</section>
+</main>
+</body>
+</html>

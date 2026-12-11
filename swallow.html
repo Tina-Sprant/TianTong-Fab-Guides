@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>屋檐家燕与泥巢 · TianTong</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body><main>
+<nav><a href="index.html">全部指南 / All guides</a> · <a href="#english" lang="en">English</a></nav>
+<header><h1>屋檐家燕与泥巢</h1><p lang="en">Barn Swallow and Mud Nest | Eave Wildlife</p></header>
+<p>一只停栖的家燕站在杯形泥巢边缘，巢内铺有稻草，放着两枚蛋。鸟、巢和蛋合并在同一个静态网格中。整个组合约长 18.73 厘米、宽 12.48 厘米、高 13.71 厘米。</p>
+<h2>把燕巢贴到墙上</h2>
+<ol><li>解压后，在 Blender 选择 <strong>File → Import → glTF 2.0</strong>，打开 <code>Models/Barn_Swallow_and_Mud_Nest.glb</code>，保留导入的材质。泥壳、羽毛和细节纹理已经内嵌。</li>
+<li>先将巢的开口朝上，平背转向墙面。原点位于整个组合的底部中央。Blender 中贴墙的平面在局部 <strong>Y = +5.816 厘米</strong>；直接使用原生 Y 向上的 glTF 坐标时，对应局部 <strong>Z = −5.816 厘米</strong>。</li>
+<li>从侧面看，让泥巢背面与墙贴合，然后从斜上方检查巢口和两枚蛋是否可见。房檐、墙体和展台由场景提供。</li></ol>
+<h2>近景与游戏使用</h2><p>模型有四个材质槽和一个精度级别，约 17.67 万个三角面。鸟身与巢一起移动。飞行动作、单独拾取蛋或阻挡玩家的碰撞，需要在使用项目中另行制作。</p>
+<section id="english" lang="en"><h2>Quick-start guide</h2>
+<p>A perched barn swallow, a straw-lined mud cup and two eggs form one static mesh. The combined asset measures about 18.73 × 12.48 × 13.71 cm. All four material slots use embedded texture images.</p>
+<ol><li>Extract the archive. In Blender, use <strong>File → Import → glTF 2.0</strong> and open <code>Models/Barn_Swallow_and_Mud_Nest.glb</code> with materials enabled.</li>
+<li>Turn the flat back of the cup toward the wall and keep the opening upright. The origin sits at the bottom centre. In Blender the wall-contact plane is at local <strong>Y = +5.816 cm</strong>. In native Y-up glTF coordinates it is at local <strong>Z = −5.816 cm</strong>.</li>
+<li>Check from the side for a gap behind the nest. Then look down slightly from the front to frame the cup and eggs. Use your own wall, roof or eave.</li></ol>
+<p>The single mesh has 176,696 triangles at one authored detail level. Set up any animation, separately collectible eggs or gameplay collision in your project.</p>
+</section>
+<p><a href="https://www.fab.com/listings/359a6048-7e81-4011-bd5c-35a0f5ee2d46">查看 Fab 商品 / View on Fab</a></p>
+</main></body>
+</html>

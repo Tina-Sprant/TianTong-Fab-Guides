@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>庭院锦鲤与溪流小鱼 · TianTong</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body><main>
+<nav><a href="index.html">全部指南 / All guides</a> · <a href="#english" lang="en">English</a></nav>
+<header><h1>庭院锦鲤与溪流小鱼</h1><p lang="en">Garden Koi and Stream Minnow | Animated Pond Fish</p></header>
+<p>红白锦鲤约长 33.4 厘米，有三种背部斑纹；银色溪流小鱼约长 12.1 厘米，有独立的体形。可以把快游的锦鲤和缓游的小鱼放在同一片水域。</p>
+<h2>选对文件</h2>
+<p>1.1.0 的 GLB 压缩包把四条可游动的鱼放在 <code>Animated/</code>，把早期场景使用的四个静态版本放在 <code>Models/</code>。另一份 Blender 压缩包里有四个可编辑的源文件。每条动态鱼各有一套 14 骨骼绑定，贴图随文件内嵌。</p>
+<h2>让第一条鱼游起来</h2>
+<ol><li>在 Blender 选择 <strong>File → Import → glTF 2.0</strong>，导入 <code>Animated/Kohaku_Islands.glb</code>。也可以直接打开源文件 <code>Blender/Kohaku_Islands.blend</code>。</li>
+<li>选中骨架，在 <strong>Action Editor</strong> 选择 <code>Glide</code> 或 <code>Cruise</code>。前者是 4 秒缓游，后者是 2 秒快游。也可以在 NLA 编辑器中单独播放相应轨道。把时间轴的播放范围设为动作长度，观察尾鳍是否顺畅循环。</li>
+<li>这两段动作都在原地摆尾。让骨架沿场景中的曲线移动，鱼就会向前游。布置鱼群时可错开每条鱼的动作起点。水面、运动路径和需要的碰撞由使用场景提供。</li></ol>
+<section id="english" lang="en"><h2>Quick-start guide</h2>
+<p>The three red-and-white Kohaku share a body shape and have different markings. Each is about 33.4 cm long. The silver minnow has a separate body and is about 12.1 cm long.</p>
+<ol><li>In the version 1.1.0 GLB archive, choose <code>Animated/Kohaku_Islands.glb</code> for the rigged fish. The <code>Models/</code> folder contains the four original static props. The separate Blender archive contains four editable sources with packed textures.</li>
+<li>In Blender, import the GLB using <strong>File → Import → glTF 2.0</strong>, or open the matching <code>.blend</code>. Select its 14-bone armature. Pick <code>Glide</code> for a slow four-second cycle or <code>Cruise</code> for a faster two-second cycle. You can also solo the corresponding NLA track. Set the playback range to the clip length.</li>
+<li>Both clips swim in place. Move the rig along a path in your scene for forward travel. Offset the clips when placing several fish. Supply water and gameplay collision in the destination scene as needed.</li></ol>
+</section>
+<p><a href="https://www.fab.com/listings/dcc84cd8-5648-432c-82fe-125fd7485376">查看 Fab 商品 / View on Fab</a></p>
+</main></body>
+</html>

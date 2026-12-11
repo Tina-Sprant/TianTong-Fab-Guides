@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>中式水榭木亭 · TianTong</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<nav><a href="index.html">全部指南 / All guides</a> · <a href="#en" lang="en">English</a></nav>
+<header><h1>中式水榭木亭</h1><p lang="en">Chinese Waterside Pavilion | Timber Garden Architecture</p></header>
+<p>四级石阶通向抬高的木台，平台周边设有坐凳。抬头可以看到柱础以上的木柱、横梁、外露椽木和四面起翘的瓦顶。整亭是一个静态网格，带 6 个 PBR 材质和 18 张内嵌贴图。</p>
+<h2>把石阶入口接上园路</h2>
+<ol><li>从压缩包取出 <code>WatersidePavilion.glb</code>。在 Blender 中选 <strong>文件 → 导入 → glTF 2.0</strong>。整个物件按米建模，占地约 5.61 × 6.12 米，高 5.90 米。</li>
+<li>将底部中心原点放在室外地面，旋转整亭，让石阶朝向园路。原始 glTF 坐标系向上为 Y，入口朝 +Z。导入器转换坐标后，可直接用石阶辨认入口。</li>
+<li>布置人物或相机时，从木台面量起。入口花格下方约有 2.505 米净高，前横梁下方约有 2.648 米净高。</li></ol>
+<h2>把亭子用于可行走场景</h2>
+<p>随包 <code>CollisionBoxes.json</code> 提供 52 个定向盒的中心、完整尺寸和旋转。需要人物碰撞时，在目标引擎里按同一坐标转换创建这些盒体，再用角色逐级走上石阶。GLB 提供可见几何。若项目使用静态烘焙，需另建光照 UV，随包的一套 UV 用于平铺和叠放表面纹理。</p>
+<section lang="en" id="en"><h2>Quick-start guide</h2>
+<p>Four stone treads lead to the raised timber deck and perimeter seating. Under the swept four-sided roof you can see the rafters, beams and stone column bases. The deliverable is one static mesh with six PBR materials and 18 embedded images.</p>
+<h2>Fit the entrance to a path</h2>
+<ol><li>Extract <code>WatersidePavilion.glb</code>. In Blender, choose <strong>File → Import → glTF 2.0</strong>. The pavilion measures approximately 5.61 × 6.12 m and stands 5.90 m high.</li>
+<li>Place the base-centred origin on the ground and turn the steps towards your path. In the source glTF, Y is up and the entrance faces +Z. Use the stairs for orientation after axis conversion.</li>
+<li>Measure overhead clearance from the timber deck. The entry fretwork clears it by 2.505 m and the front beam by approximately 2.648 m.</li></ol>
+<p>For a walkable scene, use the 52 oriented boxes in <code>CollisionBoxes.json</code> to create colliders in your engine. Transform the centres, full sizes and rotations into its coordinate system and walk a character up the steps to check the fit. The GLB supplies the visible mesh. For baked lighting, create a dedicated lightmap UV set. The supplied surface UVs intentionally tile and overlap.</p>
+</section>
+</main>
+</body>
+</html>

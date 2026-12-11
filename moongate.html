@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>月洞门与漏窗园墙 · TianTong</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<nav><a href="index.html">全部指南 / All guides</a> · <a href="#en" lang="en">English</a></nav>
+<header><h1>月洞门与漏窗园墙</h1><p lang="en">Chinese Moon Gate | Tiled Garden Wall</p></header>
+<p>圆形门洞两旁各开一扇漏窗，分别是冰裂纹和四瓣海棠纹。两扇窗都穿透墙体，两面都有窗套。瓦片随墙顶起伏。整面园墙是一个静态网格，带 4 个 PBR 材质和 12 张内嵌贴图。</p>
+<h2>让园路穿过门洞</h2>
+<ol><li>从压缩包取出 <code>MoongateGardenWall.glb</code>，用 glTF 2.0 导入器打开。整墙约宽 8.11 米、深 1.01 米、高 3.58 米。将底部中心原点放在地表，再转动整墙与园路对齐。</li>
+<li>给角色预留门槛和通行空间。圆洞半径 1.26 米，门槛高 7.3 厘米，从门槛顶到洞顶的净高为 2.417 米。圆洞在靠近脚边和头顶的地方都会收窄。</li>
+<li>在门的两侧各放一个物体，通过冰裂窗和海棠窗检查前后景是否可见，然后从两边走一次门洞，确认门槛没有被路面掩埋。</li></ol>
+<h2>配置门洞碰撞</h2>
+<p>随包的 <code>CollisionBoxes.json</code> 给出 160 个模型局部空间的定向盒。需要人物通行时，在引擎中按其中心、完整尺寸和旋转生成碰撞，并检查代表整墙的自动包围盒是否封住了洞口。GLB 的一套 UV 用于表面纹理。烘焙静态光照需另建光照 UV。</p>
+<section lang="en" id="en"><h2>Quick-start guide</h2>
+<p>The circular gate sits between two open lattice windows, one with an ice-crack pattern and one with four begonia lobes. Both go through the wall and have surrounds on each face. The tiled wall is one static mesh with four PBR materials and 12 embedded images.</p>
+<h2>Line up the opening</h2>
+<ol><li>Extract <code>MoongateGardenWall.glb</code> and open it with a glTF 2.0 importer. The wall measures about 8.11 m wide, 1.01 m deep and 3.58 m high. Place its base-centred origin at ground level and rotate the opening towards your path.</li>
+<li>Allow for the 7.3 cm threshold. The opening has a 1.26 m radius and 2.417 m of vertical clearance above the threshold. Its width narrows near the top and bottom.</li>
+<li>Place a prop on each side to test the views through the screens. Approach the gate from both directions and check the paving height at the threshold.</li></ol>
+<p>For character collision, build engine colliders from the 160 oriented boxes in <code>CollisionBoxes.json</code>, using their local centres, full sizes and rotations. Inspect the doorway for any automatically generated hull spanning the opening. The GLB supplies the visible wall and one surface UV set. Add a separate lightmap UV set for static baked lighting.</p>
+</section>
+</main>
+</body>
+</html>
