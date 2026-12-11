@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>场景巡检取景工具 · TianTong</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<nav><a href="index.html">全部指南 / All guides</a> · <a href="#en" lang="en">English</a></nav>
+<header><h1>场景巡检取景工具</h1><p lang="en">Grounded View Survey | Unreal Editor</p></header>
+<p>在 Windows 的 Unreal 编辑器里，从指定区域抽取有地面支撑、能容纳站立人体的位置，用当前透视视口拍照。每个机位生成一张 PNG 和一份 JSON，记录相机位置、朝向和地面命中点。同一张地图默认让新机位与历史机位保持至少 6 米水平间距。</p>
+<h2>用示例地图跑两轮</h2>
+<ol><li>该工具已在 Windows 的 UE 5.8.4 上验证。解压源码包安装时，描述文件应位于 <code>YourProject/Plugins/FieldSurvey/FieldSurvey.uplugin</code>。在 <strong>Edit → Plugins</strong> 启用 Field Survey，并确认 Python Editor Script Plugin 和 Editor Scripting Utilities 已启用，按提示重启。</li>
+<li>在内容浏览器中显示 Plugin Content，打开 <strong>Field Survey Content → Demo → Terrace</strong>。结束 Play In Editor，让一个透视关卡视口保持活动。</li>
+<li>选择 <strong>Tools → Field Survey → Capture a survey round</strong>。示例会拍摄两个机位，再恢复原视角。选 <strong>Open survey results</strong> 查看 PNG 和 JSON，保持同一个种子再拍一轮，检查机位间距。另一个示例 Gallery 展示室内取样。</li></ol>
+<h2>在自己的地图取样</h2>
+<p>保存地图，选中界定取景区域的场景对象，再选 <strong>Create or open map profile</strong>。配置位置在 <code>Saved/FieldSurvey/Profiles</code>，距离单位为厘米。保留各轮的机位 JSON，工具会读取它们来避开旧位置。室内拍到屋顶时，可将区域的向下检测起点调到屋顶以下。角色能否走到拍摄点以及打包后的帧率需要另行试玩。</p>
+<section lang="en" id="en"><h2>Quick-start guide</h2><p>This Windows level-editor plugin samples standing positions inside named regions and captures the active perspective viewport. Each station writes a PNG and a JSON receipt. The default minimum horizontal spacing is 6 m within a map. The plugin has been tested in UE 5.8.4 on Windows.</p>
+<ol><li>For installation from source, place the descriptor at <code>YourProject/Plugins/FieldSurvey/FieldSurvey.uplugin</code>. Enable Field Survey, Python Editor Script Plugin and Editor Scripting Utilities, then restart when prompted.</li><li>Show Plugin Content and open <strong>Field Survey Content → Demo → Terrace</strong>. Stop Play In Editor and use a perspective level viewport.</li><li>Choose <strong>Tools → Field Survey → Capture a survey round</strong>. The sample takes two photos and restores your camera. Choose <strong>Open survey results</strong>, then run a second round with the same seed to check spacing. Gallery provides an indoor example.</li></ol><p>For a saved map of your own, select actors enclosing the survey area and use <strong>Create or open map profile</strong>. The profile lives in <code>Saved/FieldSurvey/Profiles</code> and distances are in centimetres. Keep the station JSON receipts so later rounds can exclude prior locations. For interiors, put the top of the floor trace below the roof. Test character traversal and packaged-game performance separately.</p></section>
+</main></body></html>

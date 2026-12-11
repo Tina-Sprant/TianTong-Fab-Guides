@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>中式村屋：茅顶与灰瓦 · TianTong</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <nav><a href="index.html">← 全部指南 / All guides</a></nav>
+  <h1>中式村屋：茅顶与灰瓦</h1>
+  <p lang="en">Rural Chinese Farmhouses | Thatch and Grey Tile</p>
+  <p>两栋民居可以分别放置。灰瓦房的门洞敞开，可从屋檐下看到瓦端和木构。茅顶房的前门关闭，檐边可见成束的芦苇。八面外墙各有固定在墙面的雨痕、受潮痕和灰泥修补。</p>
+  <h2>两栋房，七个可编辑部件</h2>
+  <ul>
+    <li><strong>灰瓦房 · Grey Tile</strong> 有 5 个部件，分别为房身、屋顶木构、瓦当檐端、铺瓦和屋脊。</li>
+    <li><strong>茅顶房 · Reed Thatch</strong> 有 2 个部件，分别为房身和芦苇屋面。</li>
+  </ul>
+  <p>Blender 源文件内打包了图像，同时附有单独的纹理文件。两栋房的门窗都是静态构件。商品图里的棚拍地面和灯光仅用于展示。</p>
+  <h2>第一次放置</h2>
+  <ol>
+    <li>在 Blender 4.5 LTS 或更高版本打开 <code>RuralFarmhouses.blend</code>。两栋房分属不同集合，移动其中一栋时选中该集合内的全部部件。</li>
+    <li>两栋房都以米为单位，共用各自地基中心的地面原点。把原点放到室外地表，地基底部会略微埋入地面。</li>
+    <li>从 Fab 的 <strong>Additional files</strong> 取得 <code>Models/GreyTile.glb</code> 或 <code>Models/ReedThatch.glb</code>。每个文件都是一栋含材质的整房。Unreal 可用 <strong>Import Into Level</strong> 保留各部件的位置，也可让同一栋房的所有部件使用相同的变换。</li>
+  </ol>
+  <h2>碰撞与法线</h2>
+  <p>GLB 交付可见几何，游戏中的墙体阻挡和门洞通行需在项目中配置。单独把 PNG 法线贴图导入 Unreal 时，请开启 <strong>Flip Green Channel</strong>，这些贴图使用 OpenGL 切线空间约定。</p>
+  <section lang="en">
+    <h2>Place either house</h2>
+    <p>The grey-tile house has five editable sections and an open doorway. The thatched house has two sections and a closed front door. Doors and shutters are static. The gallery floor and lights are presentation fixtures.</p>
+    <ol>
+      <li>Open <code>RuralFarmhouses.blend</code> in Blender 4.5 LTS or later. Select every section in one house’s collection to move it together. Set its foundation origin at ground level.</li>
+      <li>For interchange, choose <code>GreyTile.glb</code> or <code>ReedThatch.glb</code>. Each contains one complete house and embedded materials. In Unreal, use <strong>Import Into Level</strong> or give all sections the same transform.</li>
+    </ol>
+    <p>Configure gameplay collision in your project. Enable <strong>Flip Green Channel</strong> when importing the loose OpenGL normal maps directly into Unreal.</p>
+  </section>
+  <p><a href="https://www.fab.com/listings/abd1485a-e4d1-4f9b-a8a2-de5114da8d78">查看 Fab 商品 / View on Fab</a></p>
+</main>
+</body>
+</html>

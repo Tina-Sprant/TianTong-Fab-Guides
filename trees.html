@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>春日桃林 · 八种花树 · TianTong</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<nav><a href="index.html">全部指南 / All guides</a> · <a href="#en" lang="en">English</a></nav>
+<header><h1>春日桃林 · 八种花树</h1><p lang="en">Flowering Peach Orchard | Eight Spring Trees</p></header>
+<p>八种独立树形从低矮的迎风桃树到开展的老桃树，树冠顶距地面约 3.82–6.05 米。每棵树有两级静态网格，适合近景和中景。完整包内有 8 个 Blender 树文件、16 个 FBX、16 个带材质的 GLB，以及共用的 8 张 1024 × 1024 贴图。</p>
+<h2>先放一棵，再铺一片</h2>
+<ol><li>将整包解压到同一目录，在 Blender 4.5 打开 <code>Blender/PO_Ancient.blend</code>。默认显示细节较多的 LOD0。在大纲视图中隐藏 LOD0、显示 LOD1，即可单独检查轻量版本。</li>
+<li>把树干基部的原点放在地表，让根部埋入土中。想看坡地效果，打开 <code>Examples/Flat_and_15deg_Terrace.blend</code>。保留旁边的 Blender 目录，示例通过相对路径载入树木。</li>
+<li>在 Unreal 中将某一树形的 LOD0 FBX 导入为静态网格，再在静态网格编辑器中导入同名树形的 LOD1。两级共用原点，切换时树根应留在原位。</li></ol>
+<h2>花瓣出现整块矩形时</h2>
+<p>检查 <code>M_PO_Blossom</code> 的混合模式是否为 Masked，开启双面，把颜色纹理的 Alpha 接到 Opacity Mask，裁切值设为 0.43。树叶使用双面不透明材质。FBX 导入时选 Replace 保留顶点色，再将颜色纹理 RGB 与顶点色 RGB 相乘。Unreal 使用 NormalDX，Blender 使用 NormalGL。</p>
+<section lang="en" id="en"><h2>Quick-start guide</h2><p>Eight static peach tree forms stand 3.82–6.05 m tall. Each has two authored mesh LODs and is intended for near or middle-distance planting. The complete archive includes eight Blender files, 16 FBXs, 16 textured GLBs and eight shared 1024 px texture maps.</p>
+<ol><li>Extract the whole archive and open <code>Blender/PO_Ancient.blend</code> in Blender 4.5. To inspect the lighter mesh, hide LOD0 and show LOD1 in the Outliner.</li><li>Set the trunk pivot at soil level. Open <code>Examples/Flat_and_15deg_Terrace.blend</code> to compare flat and sloping placements. Keep the adjacent Blender folder in place.</li><li>In Unreal, import LOD0 as a static mesh and add the matching LOD1 in the Static Mesh Editor. Keep their shared pivot.</li></ol><p>If petals appear rectangular, use a two-sided Masked blossom material with the base colour alpha connected to Opacity Mask and a clip value of 0.43. Leaves use a two-sided opaque material. Import FBX vertex colours with Replace and multiply their RGB into base colour. Use NormalDX for Unreal and NormalGL for Blender.</p></section>
+</main></body></html>

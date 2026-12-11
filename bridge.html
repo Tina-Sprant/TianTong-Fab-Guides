@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>乡野木桥与编织竹篱 · TianTong</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <nav><a href="index.html">← 全部指南 / All guides</a></nav>
+  <h1>乡野木桥与编织竹篱</h1>
+  <p lang="en">Country Timber Footbridge and Woven Bamboo Fence</p>
+  <p>一节木桥长 4 米，含 20 块踏板，两侧均有扶手和膝高横杆。桥内净宽约 1.85 米。竹篱可以沿院墙转角，篱门以铰链为轴旋转。</p>
+  <h2>包里有什么</h2>
+  <p>共 11 种模块，分别为桥跨、拼接板、桥墩、4 种篱片、3 种立柱和 1 扇门。Blender 源文件内已经搭好一座 8 米桥和一个 4 × 3 米的小院，使用的都是这 11 种模块。溪水、草地和灌木是商品图的布景。</p>
+  <h2>第一次搭桥</h2>
+  <ol>
+    <li>从 Fab 的 <strong>Additional files</strong> 下载整包，保留解压后的目录结构。用 Blender 4.5 LTS 打开 <code>CountryCrossing.blend</code>，初始场景即可看到两个拼装示例。</li>
+    <li>以桥面为 Z = 0，在 X = 0 和 4 米各放一段 <code>SM_CC_BridgeSpan04</code>。在 X = 4 米放拼接板，在 X = 0、4、8 米各放一个桥墩。这些部件共用桥面标高，墩身会自然垂到桥下。</li>
+    <li>搭围栏时，按篱片的标称跨度 0.75、1 或 1.5 米排列立柱。留出 1 米门洞，把 <code>SM_CC_Wicket100</code> 的原点放在铰链一侧，绕局部 Z 轴开门。</li>
+  </ol>
+  <h2>导入游戏引擎</h2>
+  <p>11 个 FBX 合计带有 19 个凸碰撞体。在 Unreal 中使用随包碰撞时，请保留网格原名，启用自定义碰撞导入并关闭自动生成碰撞。另附的 11 个 GLB 内嵌了材质贴图，适合快速预览外观。</p>
+  <section lang="en">
+    <h2>Build your first crossing</h2>
+    <p>The 11 modules cover the span, splice, pier, four fence panels, three posts and a hinged gate. The assembled bridge and courtyard reuse those pieces. The creek and vegetation are gallery scenery.</p>
+    <ol>
+      <li>Extract the complete archive from Additional files. Open <code>CountryCrossing.blend</code> in Blender 4.5 LTS to inspect both assemblies.</li>
+      <li>Place two spans along X at 0 and 4 m, a splice at 4 m, and piers at 0, 4 and 8 m. Use deck height for every origin. The stone supports extend below it.</li>
+      <li>For the gate, leave a 1 m opening and place its origin on the hinge side. Rotate the leaf about its local Z axis. Use the FBXs for supplied collision and the GLBs for textured visual meshes.</li>
+    </ol>
+  </section>
+  <p><a href="https://www.fab.com/listings/8839478e-0682-49e9-88d1-66272e009897">查看 Fab 商品 / View on Fab</a></p>
+</main>
+</body>
+</html>
