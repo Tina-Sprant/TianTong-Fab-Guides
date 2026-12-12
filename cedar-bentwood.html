@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>弯木箱工坊 · 红雪松箱和三道锯槽 · TianTong</title><link rel="stylesheet" href="style.css"></head>
+<body><main><nav><a href="index.html">全部指南 / All guides</a> · <a lang="en" href="#en">English</a></nav>
+<header><h1>弯木箱工坊 · 红雪松箱和三道锯槽</h1><p lang="en">Bentwood Boxmaker | Red Cedar, Split Root and Three Kerfs</p></header>
+<p>七件道具是连续弯折的箱壁、入槽底板、揭盖、三道开槽练习板、半弯工艺样、劈开的根条及手削木销。这是无装饰的日用箱结构样。</p>
+<h2>第一次布置与近看</h2>
+<ol><li>在 Blender 中对齐三个单件的水平中心。以米为单位，把底板的 Z 设为 0，箱壁设为 0.00608，箱盖设为 0.15375。箱盖会与三个圆润弯角和第四个接合角相合。</li>
+<li>将 <code>OpenSteamBendWitness.glb</code> 放在练习板与成品之间，根据端面三道槽观察板材怎样转角。把本体半转，可在第四角看到劈开的根条穿过两壁。抬起箱身还可检查底板台阶及磨损处。</li></ol>
+<h2>选择文件</h2>
+<p>在 Blender 4.5 LTS 中打开 <code>CedarBentwood.blend</code> 可编辑源场景。将 <code>CedarBentwood.glb</code> 按米导入可保留整组布局。另有 7 个单件 GLB，各对应一件道具。</p>
+<p>使用 Unreal Engine 5.8 工程时，打开 <code>L_CBW_Workshop</code> 查看样例。<code>SM_CBW_StudioPlinth</code> 是 UE 场景另附的展示台，与上述 7 件道具分开计数。</p>
+<section id="en" lang="en"><h2>Quick-start guide</h2>
+<p>Seven props show the bent sidewall, fitted bottom, lift-off lid, three-kerf training plank, partly bent witness, split root coil and shaved peg. The box studies the construction of a plain utility chest.</p>
+<h3>Set up and inspect the props</h3>
+<ol><li>In Blender, centre the three individual pieces horizontally. In metres, use Z = 0 for the floor, 0.00608 for the wall and 0.15375 for the lid. The lid follows three rounded bends and the fourth lapped corner.</li>
+<li>Place <code>OpenSteamBendWitness.glb</code> between the training plank and the box. Follow the three kerfs into the bent profile. Turn the body to expose the root lacing through the fourth corner, then lift it to inspect the rebated floor.</li></ol>
+<h3>Choose a format</h3>
+<p>Open <code>CedarBentwood.blend</code> in Blender 4.5 LTS to edit the source layout. Import <code>CedarBentwood.glb</code> at metre scale for the group as arranged. The other 7 GLBs each hold one prop.</p>
+<p>In the Unreal Engine 5.8 project, open <code>L_CBW_Workshop</code> for the example scene. Its <code>SM_CBW_StudioPlinth</code> is a separate presentation mesh in addition to the 7 workshop props.</p>
+</section></main></body></html>

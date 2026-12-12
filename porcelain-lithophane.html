@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>透光瓷画工坊 · 水磨浮雕、蜡模与石膏模 · TianTong</title><link rel="stylesheet" href="style.css"></head>
+<body><main><nav><a href="index.html">全部指南 / All guides</a> · <a lang="en" href="#en">English</a></nav>
+<header><h1>透光瓷画工坊 · 水磨浮雕、蜡模与石膏模</h1><p lang="en">Porcelain Lithophane | Watermill Panel, Wax Master and Casting Workshop</p></header>
+<p>七件道具包括水磨与鹭鸟透光瓷板、开槽木座、雕刻蜂蜡原模、阴型石膏模、八阶透光试片和两件塑形工具。木座计入七件，Unreal 的摄影展台另计。</p>
+<h2>第一次布置与近看</h2>
+<ol><li>将 <code>MillAndHeronPorcelainPlaque.glb</code> 平滑面朝向相机、起伏的背面朝向柔光源。明暗来自板片厚薄。若正面布光时只见白瓷轮廓，可在 Blender 源文件中切换到 <code>Window light - porcelain demo</code> 场景，用 Cycles 检查透光。</li>
+<li>将 <code>FiredTransmissionStepGauge.glb</code> 放到同样背光下比较八级明暗。再把蜡模和石膏阴模并排，通过侧光展示一正一负的起伏。GLB 中透射和体积材质的显示随查看器而异。</li></ol>
+<h2>选择文件</h2>
+<p>在 Blender 4.5 LTS 中打开 <code>PorcelainLithophane.blend</code> 可编辑源场景。将 <code>PorcelainLithophane.glb</code> 按米导入可保留整组布局。另有 7 个单件 GLB，各对应一件道具。</p>
+<p>使用 Unreal Engine 5.8 工程时，打开 <code>L_PCL_Workshop</code> 查看样例。<code>SM_PCL_StudioPlinth</code> 是 UE 场景另附的展示台，与上述 7 件道具分开计数。</p>
+<section id="en" lang="en"><h2>Quick-start guide</h2>
+<p>Seven props supply the mill-and-heron plaque, slotted walnut foot, carved wax master, negative plaster matrix, eight-step transmission gauge and two modelling tools. The walnut foot counts among the seven. The Unreal studio plinth is separate.</p>
+<h3>Set up and inspect the props</h3>
+<ol><li>Turn the smooth face of <code>MillAndHeronPorcelainPlaque.glb</code> towards the camera and place a bright diffuser behind the carved reverse. Thickness produces the image. If front light only shows a white surface, open the Blender scene <code>Window light - porcelain demo</code> in Cycles to inspect the backlit setup.</li>
+<li>Set <code>FiredTransmissionStepGauge.glb</code> against the same light to compare the eight thickness levels. Pair the wax master and negative plaster matrix under raking light for a relief study. GLB transmission and volume rendering depend on the viewer.</li></ol>
+<h3>Choose a format</h3>
+<p>Open <code>PorcelainLithophane.blend</code> in Blender 4.5 LTS to edit the source layout. Import <code>PorcelainLithophane.glb</code> at metre scale for the group as arranged. The other 7 GLBs each hold one prop.</p>
+<p>In the Unreal Engine 5.8 project, open <code>L_PCL_Workshop</code> for the example scene. Its <code>SM_PCL_StudioPlinth</code> is a separate presentation mesh in addition to the 7 workshop props.</p>
+</section></main></body></html>
