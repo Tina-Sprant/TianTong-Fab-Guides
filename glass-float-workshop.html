@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>玻璃浮球工坊 · 吹制浮球与麻绳网套 · TianTong</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<nav><a href="index.html">全部指南 / All guides</a> · <a lang="en" href="#en">English</a></nav>
+<header><h1>玻璃浮球工坊 · 吹制浮球与麻绳网套</h1><p lang="en">Glass Float Workshop | Blown Fishing Floats and Knotted Hemp Jacket</p></header>
+<p>九件静态道具中有三种封口浮球，另有独立网套、绳眼、吹制瓶口、玻璃壁剖面、封口样件和木制成形模。绿色浮球与麻绳网可拆开使用。</p>
+<h2>让网套贴合玻璃球</h2>
+<ol>
+<li>用 Blender 4.5 LTS 打开 <code>GlassFloatWorkshop.blend</code> 可编辑完整摆位。GLB 版中，<code>GlassFloatWorkshop.glb</code> 是整组；另外 9 个 GLB 可逐件放入自己的场景。</li>
+<li>整组中绿色浮球和网套已配合。若用单件 <code>SM_GF_NettedGreenGlobe.glb</code> 与 <code>SM_GF_KnottedGlobeJacket.glb</code> 重组，先清零两者旋转。在 Blender 的 Z 向上坐标中，以网套原点为准，球体原点偏移 X=−0.050、Y=0.099、Z=4.601 毫米。</li>
+<li>若需要展示制作细节，将 <code>SM_GF_CurvedWallSection.glb</code> 切面朝向镜头，用背光看玻璃厚度。编辑密闭浮球时保留气室内壁朝向空气的法线。 在 Unreal Engine 5.8 版中，打开 <code>L_GFW_Workshop</code> 查看展台上的摆位；展台另计。</li>
+</ol>
+<section lang="en" id="en"><h2>Quick-start guide</h2><p>Nine static props include three sealed floats, a net jacket, an attachment eye, open blow neck, curved glass-wall section, seal sample and wooden shaping block. The green float and hemp jacket are independently placeable.</p>
+<h3>Fit the rope jacket to the green float</h3>
+<ol>
+<li>Open <code>GlassFloatWorkshop.blend</code> in Blender 4.5 LTS to edit the arrangement. In the GLB edition, <code>GlassFloatWorkshop.glb</code> contains the full group and the 9 individual GLBs let you place each prop separately.</li>
+<li>The complete layout preserves the fitted float and jacket. To assemble <code>SM_GF_NettedGreenGlobe.glb</code> and <code>SM_GF_KnottedGlobeJacket.glb</code> separately, zero both rotations. In Blender Z-up coordinates, offset the globe pivot from the jacket pivot by X=−0.050, Y=0.099, Z=4.601 mm.</li>
+<li>For a glassmaking close-up, turn the cut edge of <code>SM_GF_CurvedWallSection.glb</code> to the camera and backlight it. When editing a sealed float, preserve the inward-facing normals that define the air chamber. In the Unreal Engine 5.8 project, open <code>L_GFW_Workshop</code> for the staged layout. The display plinth is counted separately.</li>
+</ol>
+</section></main></body></html>
