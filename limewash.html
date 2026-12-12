@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>江南灰墙 · 雨痕与盐霜贴花 · TianTong</title><link rel="stylesheet" href="style.css">
+</head><body><main>
+<nav><a href="index.html">全部指南 / All guides</a> · <a href="#en" lang="en">English</a></nav>
+<header><h1>江南灰墙 · 雨痕与盐霜贴花</h1><p lang="en">Jiangnan Limewash | Rain and Salt Weathering Decals</p></header>
+<p>这套贴花可为已有墙面添加盐霜、窗台水迹、檐下冲刷痕和石灰修补痕。每类有三种图案，共 12 款。商品图中的农舍是应用示例，使用时可选自己的墙体。</p>
+<h2>在 Unreal 中做一面受潮的墙</h2>
+<ol><li>解压 UE 版本，用 Unreal Engine 5.8 打开 <code>Limewash.uproject</code>，进入 <code>L_WeatheringOverview</code> 地图。四排展示板分别呈现四类图案，可直接查看贴花的方向和尺寸。</li>
+<li>从 <code>Limewash/Instances</code> 拖一个 <code>MI_CapillarySalt_RisingDamp</code> 到墙脚，让投影箭头指向墙面。先按宽 210 × 高 80 厘米设置，再缩短深度，避免贴到相邻墙面。在窗台下加 <code>MI_SillRunoff_TwinOutlet</code>，让两道水痕的起点对准窗沿。</li>
+<li>先调整材质实例的不透明度，再调颜色与粗糙度。若墙面始终看不到效果，检查接收网格的 <strong>Receives Decals</strong> 与项目渲染设置。交付工程采用桌面延迟渲染与 DBuffer 贴花。要将整套移入已有工程，请在内容浏览器迁移 <code>Limewash</code> 文件夹。</li></ol>
+<h2>实际尺寸与独立贴图</h2>
+<p>可从下列完整宽高起步：墙脚盐霜 210 × 80 厘米，窗台水痕 100 × 135 厘米，檐下雨痕 235 × 120 厘米，灰泥修补 95 × 76 厘米。</p>
+<p>独立 PNG 包有 36 张 2048 × 2048 贴图。每款的 <code>_BC</code> 为 sRGB 颜色图，透明度取直通 Alpha；<code>_N</code> 为 DirectX 切线空间法线；<code>_R</code> 为线性粗糙度。使用 OpenGL 法线惯例的软件需要翻转绿色通道。</p>
+<section lang="en" id="en"><h2>Quick-start guide</h2>
+<p>Add salt bloom at a wall base, runoff under a sill, rain wash below an eave or a lime repair over damaged plaster. Each family has three variations, for 12 designs in total. Supply the receiving wall. The farmhouse pictured in the gallery illustrates placement.</p>
+<h3>Weather a wall in Unreal</h3>
+<ol><li>Extract the UE edition, open <code>Limewash.uproject</code> in Unreal Engine 5.8 and load <code>L_WeatheringOverview</code>. The four rows of sample panels show the projection direction and starting sizes for all four families.</li>
+<li>Drag <code>MI_CapillarySalt_RisingDamp</code> from <code>Limewash/Instances</code> to the base of a wall. Aim the projection arrow into the wall, start at a full width of 210 cm and height of 80 cm, and keep the box shallow enough to clear neighbouring surfaces. Add <code>MI_SillRunoff_TwinOutlet</code> below a sill with the two streaks beginning at its edge.</li>
+<li>Adjust opacity first, then tint and roughness. If the decal is invisible, check <strong>Receives Decals</strong> on the receiving mesh and the project rendering settings. The supplied project uses desktop deferred shading and DBuffer decals. To transfer the library, migrate the <code>Limewash</code> folder from the Content Browser.</li></ol>
+<h3>Projection sizes and portable textures</h3>
+<p>Suggested full width × height in centimetres: salt 210 × 80, sill runoff 100 × 135, eave wash 235 × 120, and plaster repairs 95 × 76.</p>
+<p>The PNG archive contains 36 images at 2048 × 2048. For each design, <code>_BC</code> supplies sRGB base colour and straight alpha, <code>_N</code> supplies a DirectX tangent-space normal and <code>_R</code> supplies linear roughness. Flip the green channel for an OpenGL normal workflow.</p>
+</section></main></body></html>

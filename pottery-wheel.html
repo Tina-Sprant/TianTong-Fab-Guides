@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>脚踏陶轮 · 三种拉坯演示 · TianTong</title><link rel="stylesheet" href="style.css">
+</head><body><main>
+<nav><a href="index.html">全部指南 / All guides</a> · <a href="#en" lang="en">English</a></nav>
+<header><h1>脚踏陶轮 · 三种拉坯演示</h1><p lang="en">Foot-Powered Pottery Wheel | Animated Clay Throwing</p></header>
+<p>每个文件含一整套陶轮、座凳、泥浆杯与工具，以及一种会随转盘成形的泥坯。三种器形共用同款工作台。要布置一个制陶工位，选一个文件即可。</p>
+<h2>从泥团播放到成形</h2>
+<ol><li>用 Blender 4.5 LTS 打开 <code>PW_Bowl.blend</code>（敞口碗）、<code>PW_StorageJar.blend</code>（储藏罐）或 <code>PW_EwerBlank.blend</code>（尚待粘接壶把和壶嘴的窄颈壶坯）。底部木轨落在地面高度，拉坯盘面距地约 0.824 米。</li>
+<li>文件打开时停在成品。跳到第 1 帧再播放：第 1 帧看定中心的泥团，第 70 帧看开孔，第 146 帧看提壁，第 241 帧看最终外形。全程 24 帧/秒，约 10 秒。若只需静态展示，在所需帧暂停。</li>
+<li>转动时，飞轮、立轴、转盘和泥坯随 <code>CTRL_WheelRotation</code> 一起运动，座凳、挡泥盘和工具固定。要手调泥坯，先在副本上移除形态键动画，再调 <code>SM_ThrowingClay</code> 的三个相对形态键，使影响值之和不超过 1。</li></ol>
+<h2>在 GLB 中播放</h2>
+<p>将选定的 <code>.glb</code> 导入支持形态目标动画的查看器。三种文件内的片段名分别为 <code>Throw_Bowl</code>、<code>Throw_StorageJar</code>、<code>Throw_EwerBlank</code>。选中对应片段后，泥坯形状会与陶轮旋转同步。循环会从成品跳回泥团；若要停留在成品，关闭循环并停在片尾。</p>
+<section lang="en" id="en"><h2>Quick-start guide</h2>
+<p>Each file contains a complete kickwheel, seat, slip cup and tools with one animated clay form. The three vessel studies share the same workstation design. Choose a single file to furnish one pottery station.</p>
+<h3>Play the throwing sequence</h3>
+<ol><li>Open <code>PW_Bowl.blend</code> for a flared bowl, <code>PW_StorageJar.blend</code> for a storage jar, or <code>PW_EwerBlank.blend</code> for a narrow-neck ewer before the handle and spout are attached. Use Blender 4.5 LTS. The base runners sit at ground level and the wheelhead is about 0.824 m above it.</li>
+<li>The file opens on the finished vessel. Jump to frame 1 and play. Inspect the centred mound at frame 1, the opened centre at 70, the pulled wall at 146 and the finished profile at 241. Playback takes ten seconds at 24 fps. Pause on any stage for a still arrangement.</li>
+<li>The flywheel, spindle, wheelhead and clay turn together under <code>CTRL_WheelRotation</code>. The seat, splash pan and tools stay fixed. To pose the clay by hand, work in a copy, remove the shape-key animation on <code>SM_ThrowingClay</code> and keep the sum of its three relative key influences at or below one.</li></ol>
+<h3>Play the GLB edition</h3>
+<p>Import a <code>.glb</code> into a viewer that supports morph-target animation. The clips are <code>Throw_Bowl</code>, <code>Throw_StorageJar</code> and <code>Throw_EwerBlank</code> in their respective files. Playing the clip turns the wheel and changes the clay profile together. A loop resets the finished pot to the starting mound. Turn looping off and hold the final pose to display a finished vessel.</p>
+</section></main></body></html>

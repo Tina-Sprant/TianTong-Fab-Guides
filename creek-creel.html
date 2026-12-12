@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>溪边竹编鱼篓 · TianTong</title><link rel="stylesheet" href="style.css">
+</head><body><main>
+<nav><a href="index.html">全部指南 / All guides</a> · <a href="#en" lang="en">English</a></nav>
+<header><h1>溪边竹编鱼篓</h1><p lang="en">Creek Creel | Woven Bamboo Fish Trap</p></header>
+<p>同一只竹编鱼篓有岸边湿篓和架上干篓两种摆法。篓身长约 72 厘米、最宽约 42 厘米。宽端是能抽出的漏斗形入口，窄端是带铰链的圆盖。</p>
+<h2>摆放湿篓或干篓</h2>
+<ol><li>用 Blender 4.5 LTS 打开 <code>CreekCreel_Bank.blend</code> 或 <code>CreekCreel_DryingRack.blend</code>。若使用 glTF，在 GLB 压缩包中导入同名的 <code>.glb</code>。每种摆法含 11 个网格对象，移动整组时一并选中。</li>
+<li>岸边版带两根桩和两条系绳。让桩尖埋入岸土，在模型原点上方约 0.18 米处放自己的水面，对齐竹身不规则的水印。晾晒版带交叉竹架，可直接摆在干燥地面。</li>
+<li>只摆鱼篓时，在大纲视图中隐藏名称以 <code>SM_Bank_</code> 或 <code>SM_Rack_</code> 开头的部件。若自行重建湿竹材质，保留网格顶点颜色，按顶点湿度遮罩还原水印。</li></ol>
+<h2>检查盖子和可拆入口</h2>
+<p>如果下载的是 <code>CreekCreel_BothEditions</code> 合并文件，两种摆法已并排放好。移动 <code>Bank_Assembly</code> 或 <code>DryingRack_Assembly</code> 可连同它的子对象一起移动。合并 GLB 里的盖子片段分别为 <code>Bank_ServiceHatch</code> 和 <code>DryingRack_ServiceHatch</code>。</p>
+<p>在 Blender 播放时间轴：第 1–13 帧圆盖闭合，第 36–50 帧打开约 105°，第 73 帧闭回。手动开盖前先静音盖子的动画，再绕 <code>SM_Creel_HingedServiceLid</code> 的局部 Y 轴转动。GLB 中对应的片段名为 <code>Creel_ServiceHatch</code>，时长 3 秒。</p>
+<p>演示抽出入口时，选中 <code>SM_Creel_RemovableEntranceFunnel</code>，在模型初始朝向下沿世界 X 轴负向移动约 0.27 米。开盖与抽出漏斗是两种独立操作。</p>
+<section lang="en" id="en"><h2>Quick-start guide</h2>
+<p>Choose between a water-darkened creel moored on the bank and a dry creel resting on crossed bamboo trestles. The basket body is about 72 cm long and 42 cm across the belly. The entrance funnel is at the wide end and the hinged service hatch is at the narrow end.</p>
+<h3>Place the basket</h3>
+<ol><li>Open <code>CreekCreel_Bank.blend</code> or <code>CreekCreel_DryingRack.blend</code> in Blender 4.5 LTS. In a glTF workflow, import the matching <code>.glb</code> from the GLB archive. Select all 11 mesh objects when moving the assembly.</li>
+<li>The bank edition has two stakes and two mooring lines. Sink the stake tips into the bank and place your water surface about 0.18 m above the model origin to align with the damp line. Place the rack edition on dry ground.</li>
+<li>To show the creel by itself, hide objects beginning with <code>SM_Bank_</code> or <code>SM_Rack_</code>. When rebuilding the damp bamboo material in another engine, carry the mesh vertex colours through as the moisture mask.</li></ol>
+<h3>Open the hatch and remove the funnel</h3>
+<p>If your download is the combined <code>CreekCreel_BothEditions</code> file, both versions are arranged side by side. Move the parent <code>Bank_Assembly</code> or <code>DryingRack_Assembly</code> to position all its parts together. In the combined GLB the clips are named <code>Bank_ServiceHatch</code> and <code>DryingRack_ServiceHatch</code>.</p>
+<p>In Blender the hatch is closed at frames 1–13, stays open at about 105° at frames 36–50, and closes again at frame 73. For a manual pose, mute the hatch animation and rotate <code>SM_Creel_HingedServiceLid</code> about its local Y axis. In the GLB, play the three-second <code>Creel_ServiceHatch</code> clip.</p>
+<p>To show the entrance insert being removed, move <code>SM_Creel_RemovableEntranceFunnel</code> about 0.27 m along negative world X while the assembly is in its original orientation. This movement is independent of the hatch clip.</p>
+</section></main></body></html>
