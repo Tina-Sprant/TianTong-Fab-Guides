@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>集市杆秤 · 铜盘、秤砣与展架 · TianTong</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body><main>
+<nav><a href="index.html">全部指南 / All guides</a> · <a href="#en" lang="en">English</a></nav>
+<header><h1>集市杆秤 · 铜盘、秤砣与展架</h1><p lang="en">Chinese Market Steelyard | Brass Pan and Sliding Poise</p></header>
+<p>秤杆长约 53.34 厘米，铜盘外径约 15.9 厘米。包中有一杆秤、一座可移除的木展架和一只示例布袋。秤星和砣的滑动适合做集市场景展示，刻度为装饰，无法用来读出布袋重量。</p>
+<h2>预览六秒称量动作</h2>
+<ol>
+<li>在 Blender 4.5 LTS 打开 <code>MarketSteelyard.blend</code>，以每秒 24 帧播放第 1–145 帧。使用 glTF 2.0 查看器时打开 <code>MarketSteelyard.glb</code>，选择 <code>Slide, tip and settle</code>。</li>
+<li>留意秤砣沿杆滑动，秤杆随之俯仰，吊着的铜盘保持水平，最后回到起始姿态。这段运动由关键帧驱动。</li>
+</ol>
+<h2>把秤从展架移到摊位上</h2>
+<ol>
+<li>在 Blender 的大纲视图关闭 <code>02 - Removable display stand</code> 集合。选择 <code>STEELYARD - instrument origin</code>，把整杆秤移到摊位悬挂处。需要空盘时再关闭 <code>03 - Sample bag</code>。</li>
+<li>要自定姿态，先停用或编辑原动作。<code>Sliding poise - travel X</code> 沿局部 X 轴移动秤砣及其吊索。<code>Beam pivot - weighing motion</code> 绕局部 Y 轴调整秤杆俯仰。改变杆的角度后，调整 <code>Pan pendant - stays plumb</code> 的反向旋转，检查三根盘绳能否自然下垂。</li>
+</ol>
+<p>近景可从秤杆侧上方看两排秤星，再从铜盘下方看锤揲纹。两种文件均内含六套材质和十八张颜色、粗糙度及法线贴图。</p>
+<section lang="en" id="en">
+<h2>Quick-start guide</h2>
+<p>The beam is approximately 53.34 cm long and the brass pan is about 15.9 cm across. The package includes one steelyard, a removable wooden display stand and a sample cloth pouch. The scale markings are decorative. The animation shows how the instrument moves without assigning a measured mass to the load.</p>
+<h3>Preview the six-second motion</h3>
+<ol>
+<li>Open <code>MarketSteelyard.blend</code> in Blender 4.5 LTS and play frames 1–145 at 24 fps. In a glTF 2.0 viewer, open <code>MarketSteelyard.glb</code> and select <code>Slide, tip and settle</code>.</li>
+<li>Watch the poise slide, the beam tip and the suspended pan stay level as the instrument settles back into its starting pose. The sequence uses keyframes.</li>
+</ol>
+<h3>Move the instrument from the stand to a stall</h3>
+<ol>
+<li>In the Blender Outliner, disable the <code>02 - Removable display stand</code> collection. Move <code>STEELYARD - instrument origin</code> to hang the complete instrument in the stall. Disable <code>03 - Sample bag</code> for an empty pan.</li>
+<li>For a custom pose, mute or edit the existing animation first. Move <code>Sliding poise - travel X</code> along local X to move the weight with its sling. Pitch <code>Beam pivot - weighing motion</code> around local Y. After changing the beam angle, counter-rotate <code>Pan pendant - stays plumb</code> and check the three suspension cords.</li>
+</ol>
+<p>For a close shot, look across the beam to see the two rows of graduation pins, then look up from underneath the dish to see the hammer marks. Both formats include six materials and eighteen colour, roughness and normal textures.</p>
+</section>
+</main></body></html>

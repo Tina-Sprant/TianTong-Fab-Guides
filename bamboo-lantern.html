@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>竹骨手提纸灯 · 点亮与熄灭 · TianTong</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body><main>
+<nav><a href="index.html">全部指南 / All guides</a> · <a href="#en" lang="en">English</a></nav>
+<header><h1>竹骨手提纸灯 · 点亮与熄灭</h1><p lang="en">Bamboo and Paper Hand Lantern | Lit and Unlit</p></header>
+<p>一盏六面竹骨纸灯，有点亮和熄灭两种独立状态。两种状态连提梁高约 54.8 厘米，占地约 37.9 × 33.7 厘米，原点都在烛台正下方的地面。</p>
+<h2>把同一盏灯从白天换到夜里</h2>
+<ol>
+<li>在 Blender 4.5 LTS 打开 <code>BambooLantern_Unlit.blend</code>，或将 <code>BambooLantern_Unlit.glb</code> 导入支持 glTF 2.0 的场景。摆好灯的位置，保留整组物件的相对位置。</li>
+<li>夜景使用 <code>BambooLantern_Lit.blend</code> 或 <code>BambooLantern_Lit.glb</code>。沿用白天版本的位置、旋转和缩放，并关闭白天版本的可见性。点亮版内含发光纸面和一小片火焰网格。</li>
+<li>需要烛光照到旁边的墙面时，在烛台中心上方约 15 厘米处添加场景点光源。先检查墙面亮度，再调整灯光强度，避免纸上的墨纹过曝。</li>
+</ol>
+<h2>看清灯纸和内部做工</h2>
+<p>六面灯纸共同使用 3072 × 2048 纹理图集。纸材质使用双面渲染和透明度遮罩，斜看纸边可见针孔。要拍剖面，在物体列表里临时隐藏朝向镜头的 <code>SM_PaperPanel_01</code> 至 <code>SM_PaperPanel_06</code> 中的几面，就能看见竹肋、绑绳和烛杯。恢复灯纸可见性后，从底部还能看见交叉托架和六只脚。</p>
+<section lang="en" id="en">
+<h2>Quick-start guide</h2>
+<p>The six-panel bamboo lantern comes in separate lit and unlit states. Both are about 54.8 cm high including the handle and measure about 37.9 × 33.7 cm across. Their origins sit on the ground directly below the candle stand.</p>
+<h3>Switch the same lantern from daylight to night</h3>
+<ol>
+<li>Open <code>BambooLantern_Unlit.blend</code> in Blender 4.5 LTS, or import <code>BambooLantern_Unlit.glb</code> into a glTF 2.0 scene. Position the entire assembly so the paper, handle and frame stay together.</li>
+<li>For night, use <code>BambooLantern_Lit.blend</code> or <code>BambooLantern_Lit.glb</code>. Give it the daylight assembly’s position, rotation and scale, then hide the daylight version. The lit version contains an emissive paper surface and a small flame mesh.</li>
+<li>For candlelight on a nearby wall, place a scene point light about 15 cm above the centre of the lantern’s base. Adjust it while watching the wall and the ink patterns on the paper.</li>
+</ol>
+<h3>Inspect the paper and frame</h3>
+<p>The six panels share a 3072 × 2048 paper atlas. The double-sided paper material uses an alpha mask for the pinholes. For a cutaway, temporarily hide the camera-facing panels from <code>SM_PaperPanel_01</code> through <code>SM_PaperPanel_06</code> to reveal the ribs, lashings and candle cup. Restore the panels and look underneath to see the crossed bearers and six feet.</p>
+</section>
+</main></body></html>

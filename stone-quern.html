@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>庭院手推石磨 · 磨盘与转动动画 · TianTong</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body><main>
+<nav><a href="index.html">全部指南 / All guides</a> · <a href="#en" lang="en">English</a></nav>
+<header><h1>庭院手推石磨 · 磨盘与转动动画</h1><p lang="en">Courtyard Rotary Quern | Dressed Stone Hand Mill</p></header>
+<p>这台手推石磨高约 45 厘米，初始姿态的水平尺寸约为 70 × 87 厘米。上磨盘、木推杆与握柄一起转动。下磨盘、铁轴、集料槽和接料陶碗留在原位。</p>
+<h2>播放四秒一圈的转动</h2>
+<ol>
+<li>在 Blender 4.5 LTS 打开 <code>CourtyardRotaryQuern.blend</code>，时间线保持每秒 24 帧，按空格播放。第 1 帧和第 97 帧是同一朝向。循环播放时把结束帧设为 96，接回起点时手柄不会多停一帧。</li>
+<li>使用 GLB 时，在支持动画的 glTF 2.0 查看器打开 <code>CourtyardRotaryQuern.glb</code>，播放 <code>CTRL_Runner_Turn</code> 片段。看着握柄走完一圈，确认出料口仍对着接料碗。</li>
+<li>在院落中摆放时，先播放整圈再确定磨旁道具的位置，给伸出的推杆和握柄留出空间。</li>
+</ol>
+<h2>打开磨盘，查看磨齿</h2>
+<p>在 Blender 场景副本中选中 <code>CTRL_Runner_Turn</code>，上移整组即可同时看到上盘底面和下盘的放射形磨齿。要固定在某个转角，可停用控制器动作或修改关键帧。石面纹路刻在网格上，随包还有八组 2048 × 2048 材质贴图。动画表现石磨机械转动，场景需要的谷粒或出浆效果可另外添加。</p>
+<section lang="en" id="en">
+<h2>Quick-start guide</h2>
+<p>This hand mill stands about 45 cm tall, with a footprint of roughly 70 × 87 cm in its starting pose. The upper runner, wooden lever and hand grip rotate together. The lower stone, spindle, collecting gutter and ceramic catch bowl stay in place.</p>
+<h3>Play one four-second revolution</h3>
+<ol>
+<li>Open <code>CourtyardRotaryQuern.blend</code> in Blender 4.5 LTS. Leave the timeline at 24 fps and press Space. Frames 1 and 97 share the same orientation. For a continuous loop, end playback at frame 96 so the handle does not pause for an extra frame.</li>
+<li>In a glTF 2.0 viewer with animation support, open <code>CourtyardRotaryQuern.glb</code> and play the <code>CTRL_Runner_Turn</code> clip. Follow the grip through one turn and check that the spout stays over the bowl.</li>
+<li>When dressing a courtyard, watch a full turn before placing nearby props so the projecting lever and grip have clearance.</li>
+</ol>
+<h3>Inspect the working faces</h3>
+<p>In a copy of the Blender scene, select <code>CTRL_Runner_Turn</code> and lift the assembly to expose the radial furrows on both working faces. To hold a custom angle, mute the control’s action or edit its keys. The furrows are modelled in the mesh. Eight 2048 × 2048 material sets supply the surface detail. The animation drives the mechanism. Add grain or liquid effects separately if the shot calls for them.</p>
+</section>
+</main></body></html>
