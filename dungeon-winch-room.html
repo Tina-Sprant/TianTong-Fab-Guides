@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>地下绞盘室与升降铁闸 · TianTong</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<nav><a href="index.html">全部指南 / All guides</a> · <a lang="en" href="#en">English</a></nav>
+<header><h1>地下绞盘室与升降铁闸</h1><p lang="en">Dungeon Winch Room | Interactive Medieval Portcullis Gatehouse</p></header>
+<p>1.1.0 版包含 9 种建筑模块、10 种道具，共 19 种模型，示例场景内有 49 个实例和 0 个独立展台。</p>
+<h2>从手轮操作铁闸</h2>
+<ol>
+<li>在 Unreal Engine 5.8 打开 <code>L_WinchGatehouse</code>，按 Play，用 <code>WASD</code> 和鼠标走近手轮，按 <code>E</code> 启动升降。观察手轮、链条和闸格同步运动；全程约 4 秒，闸门升高 2.48 米。</li>
+<li>闸门完全升起后可从门洞查看另一面的铁件。回到手轮再按 <code>E</code> 放下铁闸。编辑示例场景时，可在 <code>LS_WinchLift</code> 检查三个运动部件的绑定。通道的建筑模块按 2.40 米长度重复。</li>
+<li>在 Blender 打开 <code>DungeonWinchRoom.blend</code>，按空格预览每秒 24 帧的第 1 至 97 帧。GLB 文件内嵌同一升降动作，可在支持 glTF 动画的查看器播放。按键操作由 Unreal 示例提供。</li>
+</ol>
+<section lang="en" id="en"><h2>Quick-start guide</h2><p>Version 1.1.0 includes 9 architectural meshes and 10 prop meshes. The gatehouse uses 49 mesh placements and contains 0 separate exhibition plinths.</p>
+<h3>Operate the gate and preview its lift</h3>
+<ol>
+<li>Open <code>L_WinchGatehouse</code> in Unreal Engine 5.8 and press Play. Walk up to the handwheel with <code>WASD</code> and the mouse, then press <code>E</code>. Watch the wheel and chain move with the grille. A complete lift takes about four seconds and raises the gate 2.48 m.</li>
+<li>With the grille raised, inspect the hardware from the other side. Return to the handwheel and press <code>E</code> to lower it. When adapting the scene, use <code>LS_WinchLift</code> to inspect the moving gate, chain and wheel bindings. Corridor modules repeat along a 2.40 m length.</li>
+<li>Open <code>DungeonWinchRoom.blend</code> and press Space to preview frames 1–97 at 24 fps. The GLB also contains the lift animation for animation-capable glTF viewers. The keyboard interaction runs in the Unreal example.</li>
+</ol>
+</section></main></body></html>
