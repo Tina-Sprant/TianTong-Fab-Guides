@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>溪畔茶园 · 茶摊、茶苗与锦鲤池 · TianTong</title><link rel="stylesheet" href="style.css">
+</head><body><main>
+<nav><a href="index.html">全部指南 / All guides</a> · <a href="#en" lang="en">English</a></nav>
+<header><h1>溪畔茶园 · 茶摊、茶苗与锦鲤池</h1><p lang="en">Creekside Tea Garden | Tea Stall, Tea Plants, Bamboo and Koi Pond</p></header>
+<p>该组合含四个成员商品，分别为乡村茶摊、近景茶苗、竹与草甸植被、动态锦鲤池。茶摊、植物与鱼池分别下载，买家在自己的场景中安排位置。</p>
+<h2>搭起茶摊，再安排植物</h2>
+<ol><li>在茶摊下载中导入 <code>Example/HillRoadTeaStall.glb</code>。示例用 17 种模型摆出 26 个实例，已含茶棚、家具和器皿。棚顶约高 2.66 米，两侧留出通行空间。</li>
+<li>近景用 <code>TeaSapling.glb</code>。这株茶苗高约 1.13 米，含 44 片叶，根部原点适合对齐种植面。将 <code>GardenFoliage.glb</code> 里的竹丛放在较远处，用较小的草丛或枯叶连接水岸。植被包有 12 个静态模型。需要远景时，另导入 <code>GardenFoliage_LOD1.glb</code> 中的八个减面模型并配置距离切换。</li></ol>
+<h2>先验证锦鲤池的动画</h2>
+<p>在 UE 5.8 中打开锦鲤池成员提供的 <code>LivingKoiPond.uproject</code>，进入 <code>L_GardenPond</code> 并运行。三条锦鲤和五条小鱼会在池中按编排好的路径游动，默认循环 40 秒。若要在同一关卡摆出茶园，可在该工程的工作副本中导入茶摊和植物，给装饰池周围留出约 2.45 × 1.59 米的参考范围。池沿会稍微超过此范围。</p>
+<section lang="en" id="en">
+<h2>Quick-start guide</h2>
+<p>The four member products are a rural tea stall, a close-up tea sapling, bamboo and meadow foliage, and the animated koi basin. Download each member and arrange them together in your own scene.</p>
+<h3>Build the tea stall and plant the bank</h3>
+<ol><li>Import <code>Example/HillRoadTeaStall.glb</code> from the stall download. The example contains 26 instances of 17 models, including the shelter, furniture and serving ware. The roof reaches about 2.66 m. Leave room to walk past the sides.</li>
+<li>Use <code>TeaSapling.glb</code> near the camera. The 1.13 m sapling has 44 leaves and a root-base pivot. Set bamboo clumps from <code>GardenFoliage.glb</code> farther back and use grass or fallen leaves at the bank. The foliage member includes 12 static meshes. For distance views, import its eight reduced-detail models from <code>GardenFoliage_LOD1.glb</code> and configure the switches in your engine.</li></ol>
+<h3>Preview the animated pond</h3>
+<p>Open the pond member’s <code>LivingKoiPond.uproject</code> in UE 5.8, load <code>L_GardenPond</code> and press Play. Three koi and five minnows follow authored paths in a 40-second default loop. To build one garden level, work in a copy of the pond project and import the stall and plants. Allow for a basin footprint of roughly 2.45 × 1.59 m, plus a little extra space for the coping.</p>
+</section></main></body></html>

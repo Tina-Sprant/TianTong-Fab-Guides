@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>写字楼街景 · 办公楼、行人与腕表 · TianTong</title><link rel="stylesheet" href="style.css">
+</head><body><main>
+<nav><a href="index.html">全部指南 / All guides</a> · <a href="#en" lang="en">English</a></nav>
+<header><h1>写字楼街景 · 办公楼、行人与腕表</h1><p lang="en">City Office Arrival | Office Tower, Animated Civilian and Modular Wristwatch</p></header>
+<p>组合包含三款分别下载的资产，供同一组街景镜头使用，包括办公塔楼与双层幕墙转角、带待机和行走动作的男性市民，以及可单独调整指针的腕表。</p>
+<h2>从建筑远景接到行人近景</h2>
+<ol><li>以米为单位导入 <code>01_Tower.glb</code> 做远景，塔楼约高 56.6 米。在行人经过镜头的位置单独摆放 <code>02_TwoStoryCornerDetail.glb</code>，用于拍摄窗框、胶条和转角。该双层样段有自己的细部尺寸，按镜头所需位置对齐。</li>
+<li>导入 <code>CityCivilian.glb</code>，播放 <code>Civilian_Idle</code> 或 <code>Civilian_Walk</code>。人物约高 1.78 米，行走片段为原地循环。要让他经过窗边，请同时移动场景中的角色根物体。若用 FBX，先导入 <code>CityCivilian.fbx</code>，再为两个动作文件选用相同的骨架。</li>
+<li>腕表特写选用 <code>FieldWatch36.glb</code>，表壳约 36.4 毫米。将时、分、秒针绕各自的局部 Z 轴调整，负值在正视表盘时为顺时针。人物随衣装已有腕表。若要装上独立腕表，先处理原表，再把表带和表壳对准目标手腕。</li></ol>
+<section lang="en" id="en">
+<h2>Quick-start guide</h2>
+<p>The three separate downloads cover a street sequence at different scales. They include the office tower and two-storey curtain-wall corner, a rigged male civilian with idle and walk cycles, and a modular watch with adjustable hands.</p>
+<h3>Cut from the skyline to a pedestrian close-up</h3>
+<ol><li>Import <code>01_Tower.glb</code> in metres for a wide shot. The tower is about 56.6 m tall. Place <code>02_TwoStoryCornerDetail.glb</code> in the pedestrian shot for a closer view of the window profiles, gaskets and corner. This separate two-storey sample has its own detailed dimensions. Align it to the opening used for the shot.</li>
+<li>Import <code>CityCivilian.glb</code> and preview <code>Civilian_Idle</code> or <code>Civilian_Walk</code>. The civilian is about 1.78 m tall. The walk loops in place, so move the character root in your scene to take him past the window. For FBX, import <code>CityCivilian.fbx</code> first and select the same skeleton for the two animation files.</li>
+<li>Use <code>FieldWatch36.glb</code> for a wristwatch insert. Its case is about 36.4 mm across. Rotate the hour, minute and second hands about their local Z axes. Negative rotation advances them clockwise when viewed from above the dial. The civilian already wears a watch, so hide or remove that accessory before fitting the separate watch and strap to his wrist.</li></ol>
+</section></main></body></html>
