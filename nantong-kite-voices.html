@@ -10,6 +10,7 @@
 <li>用 Blender 4.5 LTS 打开 <code>NantongKiteVoices.blend</code> 可编辑完整摆位。GLB 版中，<code>NantongKiteVoices.glb</code> 是整组；另外 8 个 GLB 可逐件放入自己的场景。</li>
 <li>将 <code>CutawayGourdWhistle.glb</code> 的剖面与 <code>LooseCrescentMouth.glb</code> 放在一起，可比较葫芦壳厚度、内侧干瓤和哨口底面的扩口。翻过 <code>PaintedSailAndSpars.glb</code>，竹骨和布面透出的鹭鸟纹在背面也可见。</li>
 <li>Blender 与 GLB 压缩包的 <code>Audio/</code> 文件夹中有四段 48 kHz、16 位单声道 WAV。可先试听 <code>LowGourd.wav</code>，再与 <code>GinkgoSoprano.wav</code> 比较；如自行做风筝场景，将声音作为独立音轨播放。 在 Unreal Engine 5.8 版中，打开 <code>L_NKV_Workshop</code> 查看展台上的摆位；展台另计。</li>
+<li>在 UE 的内容浏览器打开 <code>Content/NantongKiteVoices/Audio</code>，将鼠标移到 <code>SW_NKV_LowGourd</code> 缩略图上，点击播放图标试听低音葫芦哨。要让它随场景开始发声，在 <code>L_NKV_Workshop</code> 的世界大纲中选择 <code>Whistle tone LowGourd</code>，在细节面板选中它的 <strong>Audio Component</strong>，勾选 <strong>Auto Activate</strong>，再点击工具栏的 <strong>Play（播放）</strong>。四个哨声组件默认均关闭自动激活；只勾选一个即可单独听它的一段风声。</li>
 </ol>
 <section lang="en" id="en"><h2>Quick-start guide</h2><p>Eight workshop props depict a four-voice rail, loose gourd, cutaway, separate mouthpiece, ginkgo-shell soprano, paired bamboo pipes, lashing study and painted sail with spars. Both the Blender and GLB downloads include the same four synthetic whistle tones as separate WAV files.</p>
 <h3>Inspect the whistle and play the wind tones</h3>
@@ -17,5 +18,6 @@
 <li>Open <code>NantongKiteVoices.blend</code> in Blender 4.5 LTS to edit the arrangement. In the GLB edition, <code>NantongKiteVoices.glb</code> contains the full group and the 8 individual GLBs let you place each prop separately.</li>
 <li>Place <code>CutawayGourdWhistle.glb</code> beside <code>LooseCrescentMouth.glb</code> to compare shell thickness, dried pith and the flared underside of the mouth opening. Turn over <code>PaintedSailAndSpars.glb</code> to see the bamboo spars and colour showing through the painted cloth.</li>
 <li>The <code>Audio/</code> folder in the Blender and GLB archives contains four mono 48 kHz, 16-bit WAV examples. Compare <code>LowGourd.wav</code> with <code>GinkgoSoprano.wav</code>, then place or layer the sounds as separate tracks in your kite scene. In the Unreal Engine 5.8 project, open <code>L_NKV_Workshop</code> for the staged layout. The display plinth is counted separately.</li>
+<li>In the UE Content Browser, open <code>Content/NantongKiteVoices/Audio</code>. Hover over <code>SW_NKV_LowGourd</code> and click the play icon to preview the low gourd whistle. To hear it when the scene starts, select <code>Whistle tone LowGourd</code> in the Outliner of <code>L_NKV_Workshop</code>. Select its <strong>Audio Component</strong> in Details, enable <strong>Auto Activate</strong>, then click <strong>Play</strong> in the toolbar. All four whistle components start with Auto Activate off. Enable just one to hear its single gust in isolation.</li>
 </ol>
 </section></main></body></html>
