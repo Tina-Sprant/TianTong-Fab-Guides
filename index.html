@@ -6,6 +6,11 @@
 <link rel="stylesheet" href="style.css">
 <main>
   <header><p class="publisher">TianTong</p><h1>资产使用指南</h1><p lang="en">Fab asset quick-start guides · English and 简体中文</p></header>
+  <div class="guide-search" hidden>
+    <label for="guide-query">查找指南 / <span lang="en">Find a guide</span></label>
+    <input id="guide-query" type="search" autocomplete="off">
+    <p role="status" aria-live="polite"></p>
+  </div>
   <nav aria-label="选择商品 · Choose an asset">
     <a class="entry" href="bridge.html"><strong>乡村木桥与编竹围栏</strong><span lang="en">Country Timber Footbridge and Woven Bamboo Fence</span></a>
     <a class="entry" href="houses.html"><strong>灰瓦村舍与茅草屋</strong><span lang="en">Rural Chinese Farmhouses | Thatch and Grey Tile</span></a>
@@ -106,4 +111,27 @@
     <a class="entry" href="dungeon-winch-room.html"><strong>地下绞盘室与升降铁闸</strong><span lang="en">Dungeon Winch Room | Interactive Medieval Portcullis Gatehouse</span></a>
   </nav>
 </main>
+<script>
+  const search = document.querySelector(".guide-search");
+  const input = search.querySelector("input");
+  const status = search.querySelector("[role=status]");
+  function normalize(value) {
+    return value.normalize("NFKD").toLowerCase().replace(/\p{M}/gu, "").replace(/['’]/g, "");
+  }
+  const guides = Array.from(document.querySelectorAll("nav .entry"), link => ({
+    link,
+    title: normalize(Array.from(link.children, part => part.textContent).join(" "))
+  }));
+  function filterGuides() {
+    const words = normalize(input.value).trim().split(/\s+/).filter(Boolean);
+    let matches = 0;
+    for (const guide of guides) {
+      guide.link.hidden = !words.every(word => guide.title.includes(word));
+      if (!guide.link.hidden) matches++;
+    }
+    status.textContent = words.length ? matches + " 篇 / " + matches + (matches === 1 ? " guide" : " guides") : "";
+  }
+  input.addEventListener("input", filterGuides);
+  search.hidden = false;
+</script>
 </html>

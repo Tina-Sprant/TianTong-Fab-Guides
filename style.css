@@ -19,5 +19,11 @@ header { padding-bottom: 1rem; border-bottom: 2px solid #285f50; }
 .entry strong { font-size: 1.16rem; }
 .entry span { color: #3f514c; }
 .entry:hover strong { text-decoration: underline; }
+.guide-search { margin: 1.5rem 0 1rem; }
+.guide-search label { display: block; margin-bottom: .4rem; font-weight: 600; }
+.guide-search input { width: 100%; padding: .65rem .8rem; font: inherit; color: inherit; border: 1px solid #748780; border-radius: .25rem; }
+.guide-search input:focus-visible { outline: 2px solid #155c50; outline-offset: 2px; }
+.guide-search [role=status] { margin: .4rem 0 0; color: #3f514c; }
+.guide-search [role=status]:empty, .entry[hidden] { display: none; }
 section + section { border-top: 1px solid #d7e0db; margin-top: 2rem; }
-@media print { main { max-width: none; padding: 0; } nav { display: none; } }
+@media print { main { max-width: none; padding: 0; } nav, .guide-search { display: none; } }
