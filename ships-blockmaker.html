@@ -4,18 +4,18 @@
 <body><main>
 <nav><a href="index.html">全部指南 / All guides</a> · <a lang="en" href="#en">English</a></nav>
 <header><h1>木船滑轮工坊 · 木滑车与索具</h1><p lang="en">Ships' Blockmaker Workshop | Wooden Pulleys &amp; Rigging Tools</p></header>
-<p>七件静态道具分为两件成品和五件散件。成品为橡木单轮滑车与榆木双轮滑车。五件散件为空壳、铜衬套槽轮、方头铁轴、麻绳眼和硬木穿绳锥。绳和槽轮采用静态造型。</p>
+<p>七件静态道具分为两件成品和五件散件。成品为橡木单轮滑车与榆木双轮滑车。五件散件为空壳、黄铜衬套槽轮、方头铁轴、麻绳眼和硬木穿绳锥。绳和槽轮采用静态造型。</p>
 <h2>用散件展示滑车的内部结构</h2>
 <ol>
 <li>用 Blender 4.5 LTS 打开 <code>ShipsBlockmaker.blend</code> 可编辑完整摆位。GLB 版中，<code>ShipsBlockmaker.glb</code> 是整组；另外 7 个 GLB 可逐件放入自己的场景。</li>
-<li>对照成品 <code>SM_SB_SingleOakBlock.glb</code> 摆放 <code>SM_SB_MortisedShell.glb</code>、<code>SM_SB_CoakedSheave.glb</code> 和 <code>SM_SB_SquareHeadPin.glb</code>。先将约 10 厘米直径的槽轮放入空壳，再沿轮心铜衬套与壳壁孔的共同轴线放置铁轴。也可把轮向侧面拉开，露出槽底、榫槽内壁和铁轴。</li>
+<li>对照成品 <code>SM_SB_SingleOakBlock.glb</code> 摆放 <code>SM_SB_MortisedShell.glb</code>、<code>SM_SB_CoakedSheave.glb</code> 和 <code>SM_SB_SquareHeadPin.glb</code>。先将约 10 厘米直径的槽轮放入空壳，再沿轮心黄铜衬套与壳壁孔的共同轴线放置铁轴。也可把轮向侧面拉开，露出槽底、榫槽内壁和铁轴。</li>
 <li>引擎中需要简化碰撞或独立光照 UV 时，选 UE 1.0.1 工程，七件道具各有独立 UV1 和简单凸碰撞。Blender、GLB 和 FBX 为 1.0.0；FBX 单件使用外部贴图，按随包材质绑定说明接入。 在 Unreal Engine 5.8 版中，打开 <code>L_SB_Workshop</code> 查看展台上的摆位；展台另计。</li>
 </ol>
 <section lang="en" id="en"><h2>Quick-start guide</h2><p>Seven static props comprise two finished blocks and five loose pieces. The finished blocks are a single oak block and double elm block. The loose pieces are a mortised shell, coaked sheave, square-headed iron pin, hemp eye strop and hardwood splicing fid. The ropes and wheels hold a fixed pose.</p>
 <h3>Show the sheave and pin inside the shell</h3>
 <ol>
 <li>Open <code>ShipsBlockmaker.blend</code> in Blender 4.5 LTS to edit the arrangement. In the GLB edition, <code>ShipsBlockmaker.glb</code> contains the full group and the 7 individual GLBs let you place each prop separately.</li>
-<li>Use <code>SM_SB_SingleOakBlock.glb</code> as a placement reference for <code>SM_SB_MortisedShell.glb</code>, <code>SM_SB_CoakedSheave.glb</code> and <code>SM_SB_SquareHeadPin.glb</code>. Place the roughly 10 cm sheave inside the shell, then align the pin with the bronze bushing and the holes in the cheeks. For an exploded view, move the sheave to one side to expose the groove, mortise and axle.</li>
+<li>Use <code>SM_SB_SingleOakBlock.glb</code> as a placement reference for <code>SM_SB_MortisedShell.glb</code>, <code>SM_SB_CoakedSheave.glb</code> and <code>SM_SB_SquareHeadPin.glb</code>. Place the roughly 10 cm sheave inside the shell, then align the pin with the brass bushing and the holes in the cheeks. For an exploded view, move the sheave to one side to expose the groove, mortise and axle.</li>
 <li>Choose the Unreal 1.0.1 project for separate lightmap UV1 and simple convex collision on each of the seven props. The Blender, GLB and FBX editions are 1.0.0. The individual FBXs use external maps and include material binding information. In the Unreal Engine 5.8 project, open <code>L_SB_Workshop</code> for the staged layout. The display plinth is counted separately.</li>
 </ol>
 </section></main></body></html>
