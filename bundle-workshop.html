@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>乡村工坊 · 手摇石磨、脚踏陶轮与竹纸灯 · TianTong</title><link rel="stylesheet" href="style.css">
+</head><body><main>
+<nav><a href="index.html">全部指南 / All guides</a> · <a href="#en" lang="en">English</a></nav>
+<header><h1>乡村工坊 · 手摇石磨、脚踏陶轮与竹纸灯</h1><p lang="en">Village Workshop | Hand Mill, Pottery Wheel and Paper Lantern</p></header>
+<p>三款成员商品是手摇石磨、脚踏陶轮和手提竹纸灯。分别下载后，在 Blender 中可打开相应的源文件，或用 glTF 2.0 导入带纹理的 GLB。每个陶轮文件都是一套完整工位，灯笼的点亮与熄灭状态也分别存放。</p>
+<h2>搭出工位并播放两段动作</h2>
+<ol>
+<li>先摆陶轮。敞口碗选 <code>PW_Bowl.glb</code>，贮藏罐选 <code>PW_StorageJar.glb</code>，尚未安装壶嘴、壶把的窄口坯选 <code>PW_EwerBlank.glb</code>。每种都带相同的脚踏轮、座凳和工具。以碗为例，播放 <code>Throw_Bowl</code>，10 秒内轮盘旋转，泥坯由团状被拉成碗形。</li>
+<li>在另一侧摆 <code>CourtyardRotaryQuern.glb</code>。播放 <code>CTRL_Runner_Turn</code>，观察手柄跟随上盘，接料槽和碗保持原位。若用 Blender 源文件制作连续镜头，1 到 97 帧正好一圈，循环播放范围取 1 到 96 帧，避开重复端点。</li>
+<li>白天导入 <code>BambooLantern_Unlit.glb</code>，夜景选 <code>BambooLantern_Lit.glb</code>。两个版本位置与大小相同，可互换。纸罩自发光和烛焰提供亮灯外观。如需在墙面或桌面投光，可在烛芯附近补一盏场景点光源，距灯笼底部约 15 厘米。</li>
+</ol>
+<p>为陶轮预留脚踏轮转动的空间，让桌旁的光落在壶肩或碗沿上。如果导入后只见轮转、泥坯不变形，请在支持 glTF 形变目标动画的查看器中播放，或用 Blender 源文件查看同一段拉坯过程。</p>
+<section lang="en" id="en"><h2>Quick-start guide</h2>
+<p>The three member products are the rotary quern, foot-powered pottery wheel and bamboo hand lantern. Download the members individually. Open the Blender source files or import the textured GLBs with a glTF 2.0 importer. Each pottery file contains a complete station, and the lantern states are separate files.</p>
+<h3>Set up the stations and play the two moving props</h3>
+<ol>
+<li>Choose <code>PW_Bowl.glb</code> for a flared bowl, <code>PW_StorageJar.glb</code> for a storage jar, or <code>PW_EwerBlank.glb</code> for a narrow-neck body before its handle and spout are attached. Each uses the same kickwheel, seat and tools. In the bowl version, play <code>Throw_Bowl</code> to see the wheel turn and the mound stretch into a bowl over ten seconds.</li>
+<li>Place <code>CourtyardRotaryQuern.glb</code> beside the station. Play <code>CTRL_Runner_Turn</code> and watch the handle and upper stone turn while the gutter and bowl stay put. In the Blender source, frames 1 to 97 make one revolution. For a continuous loop, play frames 1 to 96 to avoid repeating the endpoint.</li>
+<li>Choose <code>BambooLantern_Unlit.glb</code> for daylight or <code>BambooLantern_Lit.glb</code> for an amber glow. The two files share placement and dimensions. The emissive paper and flame supply the lit appearance. To cast light on nearby surfaces, add a scene light near the wick, about 15 cm above the base.</li>
+</ol>
+<p>Leave the flywheel free to turn and aim the light across the pot shoulder or rim. If the wheel spins but the vessel keeps its first shape, try a glTF viewer that supports animated morph targets, or play the same sequence in the Blender file.</p>
+</section></main></body></html>
